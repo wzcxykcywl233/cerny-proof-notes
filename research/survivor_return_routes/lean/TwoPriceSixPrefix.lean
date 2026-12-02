@@ -1,0 +1,79 @@
+import AdaptiveSixRoute
+import AdaptiveSixPrefix
+import SingleHoleExit
+
+/-! Positive two-level return prices, including cheap radii zero and one. -/
+namespace TwoPriceSixPrefix
+open Finset MulAction SixReturnMotion WeightedBallGrowth
+
+open AdaptiveSixRoute
+
+theorem to_three {α Q : Type*} [Fintype Q] [DecidableEq Q] (M : DFA α Q)
+    (a : α) (e : I → Q) (c : Q → I) (entry : ∀ q, M.step q a=e (c q))
+    (l k : ℕ) (lk : l≤k)
+    (chain : NoChain M e c l k)
+    (full : ∀ x : I, orbit (Subgroup.closure (generator M e c k)) x=Set.univ)
+    (v : List α) (bad : ¬Function.Injective (fun i => c (M.evalFrom (e i) v))) :
+    ∃ (w : List α) (T : Finset I), T.card≤3 ∧ (∀ q,∃ i∈T,M.evalFrom q w=e i) ∧ w.length≤(k+1+(l+1)) + 2*(k+1)+3*(l+1)+3*v.length+4 := by
+  classical
+  let A := generator M e c k
+  let s (i : I) := c (M.evalFrom (e i) v)
+  let h := v++[a]
+  have gate (i : I) : M.evalFrom (e i) h=e (s i) := by
+    simpa [h,s,DFA.evalFrom_of_append] using entry (M.evalFrom (e i) v)
+  have reach (i j : I) : ∃ w : List A, (action A).evalFrom i w=j := by
+    obtain ⟨g,hg⟩ : j∈orbit (Subgroup.closure A) i := (full i) ▸ Set.mem_univ _
+    obtain ⟨w,hw⟩ := positive A g
+    exact ⟨w,(hw i).trans hg⟩
+  let R := univ.image s
+  have small : R.card≤5 := by
+    have bound := R.card_le_univ
+    by_contra! big
+    have eq : R.card=(univ : Finset I).card := by simp at bound ⊢;omega
+    exact bad (by simpa [Set.injOn_univ] using (card_image_iff.mp eq))
+  unfold Function.Injective at bad
+  push Not at bad
+  obtain ⟨x,y,hit,ne⟩ := bad
+  let cheap (b : A) := b.val∈generator M e c l
+  let price (b : A) := if cheap b then l+1 else k+1
+  have cp (b : A) (hb : cheap b) : price b≤l+1 := by simp [price,hb]
+  have fp (b : A) : price b≤k+1 := by by_cases hb : cheap b <;> simp [price,hb] <;> omega
+  have growth := WeightedBallGrowth.grow (action A) price cheap (l+1) (k+1) (by omega)
+    cp fp reach chain
+  have single : SingleHoleExit.Escapes price ((k+1)+(l+1)) := by
+    simpa using SingleHoleExit.of_growth price _ (growth 1)
+  have raw (u : List A) : ∃ t : List α,t.length≤cost price u ∧
+      ∀ i,M.evalFrom (e i) t=e ((action A).evalFrom i u) := by
+    induction u with
+    | nil => exact ⟨[],by simp,fun _ => rfl⟩
+    | cons b u ih =>
+      have one : ∃ s : List α, s.length+1≤price b ∧ ∀ i,c (M.evalFrom (e i) s)=b.val i := by
+        by_cases available : cheap b
+        · have eq : price b=l+1 := by simp [price,available]
+          obtain ⟨s,sl,act⟩ := available
+          exact ⟨s,by omega,act⟩
+        · obtain ⟨s,sl,act⟩ := b.property
+          exact ⟨s,by simp [price,available];omega,act⟩
+      obtain ⟨s,sl,act⟩ := one
+      obtain ⟨t,tl,act'⟩ := ih
+      refine ⟨(s++[a])++t,by simp only [cost_cons,List.length_append,List.length_singleton];omega,?_⟩
+      intro i
+      rw [DFA.evalFrom_of_append,DFA.evalFrom_of_append]
+      change M.evalFrom (M.step (M.evalFrom (e i) s) a) t=_
+      rw [entry,act,act'];rfl
+  obtain ⟨t,T,len,sz,act⟩ := AdaptiveSixPrefix.compress M e A price _ _ _ (growth 1) (growth 2) single raw h s gate x y ne hit R small
+  let w := a::(h++t)
+  have sub : univ.image (fun q => M.evalFrom q w) ⊆ T.image e := by
+    intro q hq
+    obtain ⟨p,_,rfl⟩ := mem_image.mp hq
+    obtain ⟨j,hj,eq⟩ := act (s (c p)) (mem_image_of_mem _ (mem_univ _))
+    exact mem_image.mpr ⟨j,hj,by simpa [w,DFA.evalFrom_cons,DFA.evalFrom_of_append,entry,gate] using eq.symm⟩
+  refine ⟨w,T,sz,?_,?_⟩
+  · intro q
+    obtain ⟨i,hi,eq⟩ := mem_image.mp (sub (mem_image_of_mem _ (mem_univ q)))
+    exact ⟨i,hi,eq.symm⟩
+  simp only [w,h,List.length_append,List.length_cons,List.length_nil] at len ⊢
+  omega
+
+#print axioms to_three
+end TwoPriceSixPrefix

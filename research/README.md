@@ -439,3 +439,7 @@ E_B(H)=3\operatorname{rt}(A).
 ## 第 48 节　秩六原字、秩五短词和双漏点的反向合并
 
 [秩六从十五态起的平方界、任意固定余量的逐段证明与 Lean 复核](rank_six_returns/index.md)
+
+## 第 49 节　按合并后留下的实际配置选择下一段
+
+[一般原表的选路界、秩六从十二态起的手稿平方界及本地 Lean 核验](survivor_return_routes/index.md)

@@ -7,6 +7,9 @@ For the strongly connected parent, an original letter of rank at most six
 suffices from 23 states. Weighted short returns give 475, 515 and 566
 steps in sizes 23, 24 and 25. From 29 states a word of rank at most five
 and length at most the size also suffices for any synchronizing automaton.
+For any rank-five entrance of length t the additional bound is
+9t + 7n - 24 plus the maximum number of cross-fiber pairs of a five-part
+partition of n. At n = 100, a word of length at most 569 suffices.
 H1 keeps sizes at most 22. H2 keeps the remaining high-rank machines.
 The original pair certificates and their independent lemmas are retained.
 
@@ -1323,6 +1326,90 @@ theorem short_returns_small {α Q : Type} [Fintype Q] [DecidableEq Q] (M : DFA �
   exact strong M hs a rank n reach
 
 
+namespace PricedFive
+open Finset
+
+/-- An affine lower bound on the number of pairs in one fiber. -/
+theorem tangent (b k : ℕ) : k*b ≤ b.choose 2 + (k+1).choose 2 := by
+  have step (i : ℕ) : (i+1).choose 2 = i.choose 2 + i := by
+    rw [Nat.choose_succ_succ i 1, Nat.choose_one_right, Nat.add_comm]
+  have diag (i : ℕ) : i*i = i.choose 2 + (i+1).choose 2 := by
+    induction i with
+    | zero => decide
+    | succ i ih =>
+      rw [step (i+1), step i]
+      rw [step i] at ih
+      nlinarith
+  rcases Nat.le_total b k with h | h
+  · induction k, h using Nat.le_induction with
+    | base => exact (diag b).le
+    | succ k h ih => rw [step (k+1)]; nlinarith
+  · induction b, h using Nat.le_induction with
+    | base => exact (diag k).le
+    | succ b h ih => rw [step b]; nlinarith
+
+theorem kernel_lower {α Q : Type*} [Fintype Q] [DecidableEq Q] (M : DFA α Q) (a : α) (k : ℕ) :
+    ∃ P : Finset (Finset Q), P ⊆ univ.powersetCard 2 ∧
+      k*Fintype.card Q ≤ P.card + (k+1).choose 2 *(univ.image (fun q => M.step q a)).card ∧
+      ∀ S ∈ P, (S.image (fun q => M.evalFrom q [a])).card≤1 := by
+  classical
+  let f := fun q => M.step q a
+  let R := univ.image f
+  let B := fun i => univ.filter (fun q => f q=i)
+  let C := fun i => (B i).powersetCard 2
+  let P := R.biUnion C
+  have dis : (R : Set Q).PairwiseDisjoint C := by
+    intro i _ j _ hij
+    apply disjoint_left.mpr
+    intro p hp hq
+    obtain ⟨hi,hn⟩ := mem_powersetCard.mp hp
+    obtain ⟨hj,_⟩ := mem_powersetCard.mp hq
+    obtain ⟨x,hx⟩ := card_pos.mp (show 0<p.card by omega)
+    exact hij ((mem_filter.mp (hi hx)).2.symm.trans (mem_filter.mp (hj hx)).2)
+  have count : (∑ i ∈ R,(B i).card)=Fintype.card Q := by
+    apply Eq.trans (sum_card_fiberwise_eq_card_filter univ R f)
+    have e : univ.filter (fun i => f i∈R)=univ := by ext x;simp [R]
+    rw [e,card_univ]
+  have pool : P.card=∑ i ∈ R,(B i).card.choose 2 := by
+    change (R.biUnion C).card=_
+    rw [card_biUnion dis]
+    simp only [C,card_powersetCard]
+  refine ⟨P,?_,?_,?_⟩
+  · intro p hp
+    obtain ⟨i,_,hi⟩ := mem_biUnion.mp hp
+    exact mem_powersetCard.mpr ⟨subset_univ _,(mem_powersetCard.mp hi).2⟩
+  · change k*Fintype.card Q≤P.card+(k+1).choose 2 *R.card
+    have h := sum_le_sum (s:=R) (fun i _ => tangent (B i).card k)
+    simpa [← Finset.mul_sum,count,Finset.sum_add_distrib,← pool,Nat.mul_comm R.card ((k+1).choose 2)] using h
+  · intro p hp
+    obtain ⟨i,_,hi⟩ := mem_biUnion.mp hp
+    apply card_le_one.mpr
+    intro x hx y hy
+    obtain ⟨q,hq,rfl⟩ := mem_image.mp hx
+    obtain ⟨b,hb,rfl⟩ := mem_image.mp hy
+    exact (mem_filter.mp ((mem_powersetCard.mp hi).1 hq)).2.trans
+      (mem_filter.mp ((mem_powersetCard.mp hi).1 hb)).2.symm
+
+/-- A rank-five word pays for its final pair in original letters, using
+the fiber-count inequality with any chosen integral slope k. -/
+theorem priced {α Q : Type*} [Fintype Q] [DecidableEq Q] (M : DFA α Q)
+    (hs : M.IsSynchronizing) (hn : 6 ≤ Fintype.card Q) (v : List α)
+    (rank : (univ.image (fun q => M.evalFrom q v)).card ≤ 5) (k : ℕ) :
+    ∃ w : List α, M.IsSynchronizingWord w ∧
+      w.length ≤ (9*v.length+7*Fintype.card Q-24) +
+        ((Fintype.card Q).choose 2 - (k*Fintype.card Q - 5*((k+1).choose 2))) := by
+  let K : DFA Unit Q := { start := M.start, accept := Set.univ, step := fun q _ => M.evalFrom q v }
+  obtain ⟨P,sub,size,quick⟩ := kernel_lower K () k
+  change k*Fintype.card Q ≤ P.card + (k+1).choose 2 * (univ.image (fun q => M.evalFrom q v)).card at size
+  have upper := Nat.mul_le_mul_left ((k+1).choose 2) rank
+  rw [Nat.mul_comm _ 5] at upper
+  obtain ⟨u,hu,ul⟩ := RankSixBalance.four_of_five M hs hn v rank
+  obtain ⟨w,hw,wl⟩ := pair_pool_reset M hs (by omega) u hu P v.length sub
+    (fun S h => ⟨v,le_rfl,quick S h⟩)
+  exact ⟨w,hw,by omega⟩
+
+end PricedFive
+
 def H1 : Prop :=
   ∀ {α Q : Type} [Fintype Q] [DecidableEq Q] (M : DFA α Q), 7 ≤ Fintype.card Q →
     M.IsSynchronizing → (∀ x y, ∃ w : List α, M.evalFrom x w = y) →
@@ -1344,6 +1431,10 @@ def H2 : Prop :=
     (¬ ∃ (a : α) (x y z : Q), ∀ q, M.step q a = x ∨ M.step q a = y ∨ M.step q a = z) →
     (∀ a : α, 7 ≤ (Finset.univ.image (fun q => M.step q a)).card) →
     (29 ≤ Fintype.card Q → ∀ u : List α, u.length ≤ Fintype.card Q →
+      6 ≤ (Finset.univ.image (fun q => M.evalFrom q u)).card) →
+    (∀ u : List α, (9*u.length+7*Fintype.card Q-24) +
+        ((Fintype.card Q).choose 2 - ((Fintype.card Q/5)*Fintype.card Q -
+          5*((Fintype.card Q/5+1).choose 2))) ≤ (Fintype.card Q-1)^2 →
       6 ≤ (Finset.univ.image (fun q => M.evalFrom q u)).card) →
     ¬ (∃ (u : List α) (P : Finset (Finset Q)) (d : ℕ),
       (Finset.univ.image (fun q => M.evalFrom q u)).card ≤ 5 ∧ P ⊆ Finset.univ.powersetCard 2 ∧
@@ -1377,9 +1468,17 @@ theorem main : H1 → H2 → OMA.R_CernyConjecture_cerny_conjecture_R1_H1_R1.H2 
           (Finset.univ.image (fun q => M.evalFrom q u)).card ≤ 5
       · obtain ⟨dim,u,hlen,rank⟩ := short
         exact ShortRankFiveWord.square M hs u rank hlen dim
-      · apply hhigh M hn hs reach hard norank3 _ _ noCert
-        · intro a; by_contra! ha; exact low ⟨a,by omega⟩
-        · intro dim u len; by_contra! hu; exact short ⟨dim,u,len,by omega⟩
+      · by_cases priced : ∃ u : List α, (Finset.univ.image (fun q => M.evalFrom q u)).card ≤ 5 ∧
+          (9*u.length+7*Fintype.card Q-24) +
+        ((Fintype.card Q).choose 2 - ((Fintype.card Q/5)*Fintype.card Q -
+          5*((Fintype.card Q/5+1).choose 2))) ≤ (Fintype.card Q-1)^2
+        · obtain ⟨u,rank,price⟩ := priced
+          obtain ⟨w,hw,hl⟩ := PricedFive.priced M hs (by omega) u rank (Fintype.card Q/5)
+          exact ⟨w,hw,hl.trans price⟩
+        · apply hhigh M hn hs reach hard norank3 _ _ _ noCert
+          · intro a; by_contra! ha; exact low ⟨a,by omega⟩
+          · intro dim u len; by_contra! hu; exact short ⟨dim,u,len,by omega⟩
+          · intro u budget; by_contra! hu; exact priced ⟨u,by omega,budget⟩
   · obtain ⟨u,P,d,hu,hP,fast,bound⟩ := Classical.not_not.mp noCert
     obtain ⟨w,hw,hl⟩ := entrance_reset M hs hn u hu P d hP fast
     exact ⟨w,hw,hl.trans bound⟩
