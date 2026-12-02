@@ -1,0 +1,43 @@
+arbitrary fiber sizes/internal actions: 48 exact event and total-loss minima verified
+m= 3 h= 1 N= 4 ranks=(3, 3) target=(0, 0) min_drops=  0 witness_drops=  0 shortest=  4 raw_subsets_discovered=9
+m= 6 h= 2 N= 8 ranks=(7, 7) target=(0, 0) min_drops=  5 witness_drops=  5 shortest= 25 raw_subsets_discovered=36
+m= 9 h= 3 N=12 ranks=(11, 11) target=(0, 0) min_drops= 14 witness_drops= 14 shortest= 64 raw_subsets_discovered=80
+m=12 h= 4 N=16 ranks=(15, 15) target=(0, 0) min_drops= 27 witness_drops= 27 shortest=121 raw_subsets_discovered=142
+m=15 h= 5 N=20 ranks=(19, 19) target=(0, 0) min_drops= 44 witness_drops= 44 shortest=196 raw_subsets_discovered=222
+m=18 h= 6 N=24 ranks=(23, 23) target=(0, 0) min_drops= 65 witness_drops= 65 shortest=289 raw_subsets_discovered=320
+m=21 h= 7 N=28 ranks=(27, 27) target=(0, 0) min_drops= 90 witness_drops= 90 shortest=400 raw_subsets_discovered=436
+m=24 h= 8 N=32 ranks=(31, 31) target=(0, 0) min_drops=119 witness_drops=119 shortest=529 raw_subsets_discovered=570
+m=27 h= 9 N=36 ranks=(35, 35) target=(0, 0) min_drops=152 witness_drops=152 shortest=676 raw_subsets_discovered=722
+m=30 h=10 N=40 ranks=(39, 39) target=(0, 0) min_drops=189 witness_drops=189 shortest=841 raw_subsets_discovered=892
+m= 5 h= 1 N= 6 ranks=(5, 5) target=(0, 0) min_drops=  2 witness_drops=  2 shortest= 16 raw_subsets_discovered=24
+m= 5 h= 3 N= 8 ranks=(7, 7) target=(0, 0) min_drops=  2 witness_drops=  2 shortest= 16 raw_subsets_discovered=28
+m=11 h= 2 N=13 ranks=(12, 12) target=(0, 0) min_drops= 15 witness_drops= 15 shortest=100 raw_subsets_discovered=116
+m=13 h= 4 N=17 ranks=(16, 16) target=(0, 0) min_drops= 31 witness_drops= 31 shortest=144 raw_subsets_discovered=166
+m=22 h= 6 N=28 ranks=(27, 27) target=(0, 0) min_drops= 89 witness_drops= 89 shortest=441 raw_subsets_discovered=476
+third letter r^2: law=(1, 1, 1) m=6 h=2 N=8 rank(s)=6 min_monotone_drops=3 min_strict_growth_drops=3 stride_witness=3
+third letter r^2: law=(1, 3, 51) m=6 h=2 N=8 rank(s)=6 min_monotone_drops=3 min_strict_growth_drops=3 stride_witness=3
+third letter r^2: law=(47, 2, 1) m=6 h=2 N=8 rank(s)=6 min_monotone_drops=3 min_strict_growth_drops=3 stride_witness=3
+third letter r^2: law=(1, 1, 1) m=9 h=3 N=12 rank(s)=10 min_monotone_drops=10 min_strict_growth_drops=10 stride_witness=10
+third letter r^2: law=(1, 3, 51) m=9 h=3 N=12 rank(s)=10 min_monotone_drops=10 min_strict_growth_drops=10 stride_witness=10
+third letter r^2: law=(47, 2, 1) m=9 h=3 N=12 rank(s)=10 min_monotone_drops=10 min_strict_growth_drops=10 stride_witness=10
+third letter r^2: law=(1, 1, 1) m=12 h=4 N=16 rank(s)=14 min_monotone_drops=16 min_strict_growth_drops=16 stride_witness=16
+third letter r^2: law=(1, 3, 51) m=12 h=4 N=16 rank(s)=14 min_monotone_drops=16 min_strict_growth_drops=16 stride_witness=16
+third letter r^2: law=(47, 2, 1) m=12 h=4 N=16 rank(s)=14 min_monotone_drops=16 min_strict_growth_drops=16 stride_witness=16
+third letter r^2: law=(1, 1, 1) m=15 h=5 N=20 rank(s)=18 min_monotone_drops=29 min_strict_growth_drops=29 stride_witness=29
+third letter r^2: law=(1, 3, 51) m=15 h=5 N=20 rank(s)=18 min_monotone_drops=29 min_strict_growth_drops=29 stride_witness=29
+third letter r^2: law=(47, 2, 1) m=15 h=5 N=20 rank(s)=18 min_monotone_drops=29 min_strict_growth_drops=29 stride_witness=29
+third letter r^2: law=(1, 1, 1) m=18 h=6 N=24 rank(s)=22 min_monotone_drops=37 min_strict_growth_drops=37 stride_witness=37
+third letter r^2: law=(1, 3, 51) m=18 h=6 N=24 rank(s)=22 min_monotone_drops=37 min_strict_growth_drops=37 stride_witness=37
+third letter r^2: law=(47, 2, 1) m=18 h=6 N=24 rank(s)=22 min_monotone_drops=37 min_strict_growth_drops=37 stride_witness=37
+third letter r^2: law=(1, 1, 1) m=21 h=7 N=28 rank(s)=26 min_monotone_drops=56 min_strict_growth_drops=56 stride_witness=56
+third letter r^2: law=(1, 3, 51) m=21 h=7 N=28 rank(s)=26 min_monotone_drops=56 min_strict_growth_drops=56 stride_witness=56
+third letter r^2: law=(47, 2, 1) m=21 h=7 N=28 rank(s)=26 min_monotone_drops=56 min_strict_growth_drops=56 stride_witness=56
+third letter r^2: law=(1, 1, 1) m=24 h=8 N=32 rank(s)=30 min_monotone_drops=66 min_strict_growth_drops=66 stride_witness=66
+third letter r^2: law=(1, 3, 51) m=24 h=8 N=32 rank(s)=30 min_monotone_drops=66 min_strict_growth_drops=66 stride_witness=66
+third letter r^2: law=(47, 2, 1) m=24 h=8 N=32 rank(s)=30 min_monotone_drops=66 min_strict_growth_drops=66 stride_witness=66
+third letter r^2: law=(1, 1, 1) m=27 h=9 N=36 rank(s)=34 min_monotone_drops=91 min_strict_growth_drops=91 stride_witness=91
+third letter r^2: law=(1, 3, 51) m=27 h=9 N=36 rank(s)=34 min_monotone_drops=91 min_strict_growth_drops=91 stride_witness=91
+third letter r^2: law=(47, 2, 1) m=27 h=9 N=36 rank(s)=34 min_monotone_drops=91 min_strict_growth_drops=91 stride_witness=91
+third letter r^2: law=(1, 1, 1) m=30 h=10 N=40 rank(s)=38 min_monotone_drops=103 min_strict_growth_drops=103 stride_witness=103
+third letter r^2: law=(1, 3, 51) m=30 h=10 N=40 rank(s)=38 min_monotone_drops=103 min_strict_growth_drops=103 stride_witness=103
+third letter r^2: law=(47, 2, 1) m=30 h=10 N=40 rank(s)=38 min_monotone_drops=103 min_strict_growth_drops=103 stride_witness=103

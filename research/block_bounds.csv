@@ -1,0 +1,5 @@
+block_sizes,scope,tables,sync,subset_checks,max_reset
+2+2,complete_binary,2080,1304,2608,3
+2+3,complete_binary,103740,71255,356275,6
+3+3,seeded_ternary,1500,1269,10152,6
+2+3+3,seeded_ternary,1500,1383,12447,6

@@ -1,0 +1,115 @@
+原始转移表核验，按程序列出标准输出。
+
+python3 rank_length.py
+finite threshold and weighted/raw equality comparisons: 72
+C_3: chains 3, chain_size 7, base_rt 4, physical_rt 23
+C_4: chains 4, chain_size 12, base_rt 9, physical_rt 94
+C_5: chains 5, chain_size 19, base_rt 16, physical_rt 277
+C_6: chains 6, chain_size 28, base_rt 25, physical_rt 656
+
+python3 thin_binary.py
+base_states physical_states minimum_cost idempotent_rank strongly_connected
+3 57 17 3 True
+3 57 17 3 False
+4 188 44 4 True
+
+python3 chain_section.py
+full-chain/section comparisons, feasible, infeasible, first-credit-needed: 402 331 71 10
+
+python3 guarded_configurations.py
+closed-set enumeration comparisons: 255
+same guard and proposed word, possible first cuts: [1, 2]
+first cut chooses different certified destinations: {(1, 12): {0}, (2, 3): {1}}
+C_4: lengths [1, 4, 4], total 9
+C_5: lengths [1, 5, 5, 5], total 16
+C_6: lengths [1, 6, 6, 6, 6], total 25
+C_7: lengths [1, 7, 7, 7, 7, 7], total 36
+C_8: lengths [1, 8, 8, 8, 8, 8, 8], total 49
+C_9: lengths [1, 9, 9, 9, 9, 9, 9, 9], total 64
+C_10: lengths [1, 10, 10, 10, 10, 10, 10, 10, 10], total 81
+
+python3 swept_tree_folds.py
+cylinder N scan max_fold reset max_raw_gap max_adjusted_gap sync_subtables best_static
+24 72 90 1365 84 84 2 12
+36 108 138 3191 132 132 2 21
+48 144 186 5785 180 180 2 34
+72 216 282 13277 276 276 - -
+108 324 426 30275 420 420 - -
+cube N scan max_fold reset max_raw_gap max_adjusted_gap postorder_reset_word
+8 14 19 97 17 16 21
+16 30 42 345 38 37 45
+32 62 89 1401 84 83 93
+
+python3 scan_phases.py
+n phases initial_budget specified_path_budget
+4 9 8 8
+5 12 11 11
+6 15 14 14
+7 18 17 17
+8 21 20 20
+9 24 23 23
+10 27 26 26
+11 30 29 29
+12 33 32 32
+16 45 44 44
+20 57 56 56
+24 69 68 68
+
+python3 phase_lower_bound.py
+n excluded_budget exhaustive_controllers random_controllers single_stage_budget
+4 4 260 80 6
+5 5 260 80 10
+6 12 260 80 15
+7 14 260 80 21
+8 24 260 80 28
+9 27 260 80 36
+
+python3 snapshot_controller.py
+n snapshots spanning_trees optimal_L winning_trees viable_snapshots witness_phases
+3 7 3 3 3 7 7
+4 39 16 6 16 39 23
+5 331 125 9 23 97 26
+6 4029 1296 11 3 162 36
+7 64583 16807 13 6 310 58
+raw-distance pruning at a proposed endpoint, checked on both sides
+8 12759 3528 16 22 597 111
+9 47245 16524 19 100 1375 176
+10 148923 48675 21 118 1912 232
+
+python3 one_extra_letter.py
+h N detour_length maximum_actual_drop_gap
+2 54 88 12
+3 81 188 18
+4 108 326 24
+5 135 502 30
+28 756 15038 168
+40 1080 30602 240
+k states detour_length maximum_actual_drop_gap
+3 108 188 18
+4 135 188 18
+5 162 188 18
+h sparse_binary_states detour_bits
+2 3090 1144
+3 5550 2820
+4 7386 4890
+
+python3 padded_detour.py
+delay toy_states multiplier
+1 72 8
+5 96 12
+12 138 19
+h delay physical_states multiplier certified_length
+2 5 10800 18 1584
+3 8 32238 23 4324
+4 12 43848 27 8802
+symbolic h, delay, states, multiplier, excluded jump: 55 200000 603120870 200023 604869552
+
+python3 padding_transfer.py
+base_states delay trimmed_states multiplier base_threshold
+3 1 33 6 4
+3 4 42 9 4
+3 10 60 15 4
+4 1 92 8 9
+4 4 104 11 9
+4 10 128 17 9
+extra startup cost before repair, clones added, final excess: 13 52 0

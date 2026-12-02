@@ -1,0 +1,60 @@
+$ python3 -B geodesic_jump.py
+h N optimal_length certified_length all_terminal_candidates_at_last_release_checked
+2 54 87 96 32
+3 81 187 208 256
+4 108 325 362 2048
+k N forced_rank minimum_surviving_pair_distance
+2 81 3 11
+3 108 4 11
+4 135 5 11
+6 189 7 11
+
+$ python3 -B binary_geodesic.py
+h binary_states code_length distance_after_immediate_exit binary_reset_threshold_formula
+2 10260 13 104 1131
+3 30942 15 225 2805
+4 41256 15 360 4875
+
+$ python3 -B sparse_geodesic.py
+h base_states sparse_binary_states maximum_distinct_tables immediate_exit_pair_distance
+2 54 3090 6 104
+3 81 5550 6 225
+4 108 7386 6 360
+6 162 13038 6 816
+10 270 20610 6 2040
+
+$ python3 -B connected_pair_graphs.py
+3-state binary synchronizing tables, thresholds checked, optimal L < full D: 549 2196 120
+cube dimension, states, L, E, drops, max gap, length: 7 128 7 3 3 7 21
+path family: exact threshold L=1, D=n-1, route=n-1 for n=3..30
+
+$ python3 -B controlled_pair_graphs.py
+m n controlled_L all_letters_L best_fixed_subset_L shortest_length
+4 8 2 2 2 4
+5 10 2 3 3 5
+6 12 2 4 4 6
+7 14 2 4 4 7
+12 24 2 8 - 12
+20 40 2 13 - 20
+32 64 2 21 - 32
+
+$ python3 -B good_orbit_trees.py
+156 orbit-tree routes replayed with an extra unrestricted input
+N permutation_pair_diameter hard_pair_distance routed_steps largest_first_drop
+7 6 5 38 9
+11 15 12 116 15
+17 36 34 320 31
+25 78 74 746 47
+37 171 164 1698 71
+55 378 353 3846 107
+81 820 802 8500 159
+121 1830 1802 19114 239
+
+$ python3 -B extension_cuts.py
+single-head machines, all proper sets, sets requiring a neutral escape: 487 20090 158
+n blocks arc_depth constructed_length extension_rounds neutral_escapes
+8 2 4 11 4 0
+16 4 5 27 10 1
+32 8 6 60 22 3
+32 4 9 25 10 1
+80 8 12 55 22 3

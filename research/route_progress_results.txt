@@ -1,0 +1,28 @@
+$ python3 route_progress.py
+two cycles (3,4): limit=6 stages=(4, 2, 3, 3, 2) constructed=15 shortest=15
+rank-3 regression: 1 fallback, 2 strictly gaining exceptional segments, 5 letters
+rank-3/4 landmarks: 240 cases, 0 fallback segments, 478 strictly gaining nonterminal exceptional segments
+exhaustive n=3: 1200 strongly connected synchronizing machine/law cases
+Cerny n=3..12: all constructed lengths equal (n-1)^2
+random n=4: 80 machine/law cases; 46 non-full cycles, 40 with inverse, 53 with rank-two exceptions
+random n=5: 80 machine/law cases; 51 non-full cycles, 40 with inverse, 53 with rank-two exceptions
+random n=6: 80 machine/law cases; 60 non-full cycles, 40 with inverse, 53 with rank-two exceptions
+random n=7: 80 machine/law cases; 51 non-full cycles, 40 with inverse, 53 with rank-two exceptions
+random n=8: 80 machine/law cases; 59 non-full cycles, 40 with inverse, 53 with rank-two exceptions
+random n=9: 80 machine/law cases; 62 non-full cycles, 40 with inverse, 53 with rank-two exceptions
+
+$ python3 rank_two_progress.py
+three_state_tables=168
+nonpermutation_a=120
+nonidempotent_b=144
+exhaustive_laws=504
+greedy_paths=654
+tuned_law_2n_paths=150
+several_guard_sandwiches=53
+tight_parity_orders=[3, 5, 7, 9, 11, 13, 15, 17, 19]
+
+$ python3 swap_progress.py
+transpositions: 123 routes, 63 using neutral swaps, longest stage=7, longest word=34
+adjacent swaps and 0->1: n=4, steps=8, longest stage=3, neutral swaps=3
+adjacent swaps and 0->1: n=6, steps=19, longest stage=5, neutral swaps=10
+adjacent swaps and 0->1: n=8, steps=34, longest stage=7, neutral swaps=21

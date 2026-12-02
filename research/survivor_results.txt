@@ -1,0 +1,41 @@
+$ python3 -B survivor_cover.py
+Replayed primary words and pair cleanups on 942 synchronizing machines
+n unsuccessful_circle_orders exact_reset_length
+4 3 4
+5 12 5
+6 60 6
+7 360 7
+8 2520 8
+anchors leaves tested_orders reset_length max_pair_distance min_loss_by_free_size_1_2_3
+2 5 360 11 7 2 1 0
+3 7 8 22 15 3 2 1
+4 9 8 37 22 4 3 2
+max_macro anchors leaves physical_states exact_reset short_words_without_fixed_points
+1 2 17 38 35 2
+2 3 73 228 220 6
+3 4 193 788 773 14
+
+$ python3 -B survivor_arcs.py
+n all_pair_SCC half_pair_distance maximum_pair_distance routed_word_length first_reset longest_merge_segment
+26 325 28 36 409 409 95
+32 496 44 54 631 631 117
+47 1081 108 115 1396 1396 396
+62 1891 184 204 2461 2461 831
+92 4186 424 454 5491 5491 2151
+122 7381 764 804 9721 9721 4071
+182 16471 1744 1804 21781 21781 9711
+
+$ python3 -B survivor_gaps.py
+Exact suffix formula agreed with all subsets for 2 <= n <= 14
+n prefix first_drop exact_remaining
+4 6 6 6
+9 30 21 48
+16 84 52 180
+36 330 186 1050
+64 840 456 3528
+144 3036 1596 18876
+
+$ python3 -B survivor_quotients.py
+synchronizing_lifts checked_fibre_subsets max_route_minus_optimum
+160 2080 2
+Cerny full pair SCC and sharp unary quotient chains checked for n=3..12

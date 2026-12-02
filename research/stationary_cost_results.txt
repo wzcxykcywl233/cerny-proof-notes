@@ -1,0 +1,58 @@
+Cerny   n= 2  mode=all  p(rotation)=1/2  pi=(2, 1)  seed=3  counts=[0]  bound=1  shortest=1
+Cerny   n= 2  mode=reachable  p(rotation)=1/2  pi=(2, 1)  seed=3  counts=[0]  bound=1  shortest=1
+Cerny   n= 3  mode=all  p(rotation)=1/2  pi=(2, 2, 1)  seed=3  counts=[2, 1]  bound=4  shortest=4
+Cerny   n= 3  mode=reachable  p(rotation)=1/2  pi=(2, 2, 1)  seed=3  counts=[2, 1]  bound=4  shortest=4
+Cerny   n= 4  mode=all  p(rotation)=1/2  pi=(2, 2, 2, 1)  seed=3  counts=[4, 3, 1]  bound=9  shortest=9
+Cerny   n= 4  mode=reachable  p(rotation)=1/2  pi=(2, 2, 2, 1)  seed=3  counts=[4, 3, 1]  bound=9  shortest=9
+Cerny   n= 5  mode=all  p(rotation)=1/2  pi=(2, 2, 2, 2, 1)  seed=3  counts=[6, 5, 3, 1]  bound=16  shortest=16
+Cerny   n= 5  mode=reachable  p(rotation)=1/2  pi=(2, 2, 2, 2, 1)  seed=3  counts=[6, 5, 3, 1]  bound=16  shortest=16
+Cerny   n= 6  mode=all  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 1)  seed=3  counts=[8, 7, 5, 3, 1]  bound=25  shortest=25
+Cerny   n= 6  mode=reachable  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 1)  seed=3  counts=[8, 7, 5, 3, 1]  bound=25  shortest=25
+Cerny   n= 7  mode=all  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[10, 9, 7, 5, 3, 1]  bound=36  shortest=36
+Cerny   n= 7  mode=reachable  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[10, 9, 7, 5, 3, 1]  bound=36  shortest=36
+Cerny   n= 8  mode=all  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[12, 11, 9, 7, 5, 3, 1]  bound=49  shortest=49
+Cerny   n= 8  mode=reachable  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[12, 11, 9, 7, 5, 3, 1]  bound=49  shortest=49
+Cerny   n= 9  mode=all  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[14, 13, 11, 9, 7, 5, 3, 1]  bound=64  shortest=64
+Cerny   n= 9  mode=reachable  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[14, 13, 11, 9, 7, 5, 3, 1]  bound=64  shortest=64
+Cerny   n=10  mode=all  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[16, 15, 13, 11, 9, 7, 5, 3, 1]  bound=81  shortest=81
+Cerny   n=10  mode=reachable  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[16, 15, 13, 11, 9, 7, 5, 3, 1]  bound=81  shortest=81
+Cerny   n=11  mode=all  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[18, 17, 15, 13, 11, 9, 7, 5, 3, 1]  bound=100  shortest=100
+Cerny   n=11  mode=reachable  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[18, 17, 15, 13, 11, 9, 7, 5, 3, 1]  bound=100  shortest=100
+Cerny   n=12  mode=all  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[20, 19, 17, 15, 13, 11, 9, 7, 5, 3, 1]  bound=121  shortest=121
+Cerny   n=12  mode=reachable  p(rotation)=1/2  pi=(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1)  seed=3  counts=[20, 19, 17, 15, 13, 11, 9, 7, 5, 3, 1]  bound=121  shortest=121
+parity  n= 3  mode=all  p(rotation)=1/2  pi=(2, 2, 1)  seed=3  counts=[2, 1]  bound=4  shortest=4
+parity  n= 3  mode=reachable  p(rotation)=1/2  pi=(2, 2, 1)  seed=3  counts=[2, 1]  bound=4  shortest=4
+parity  n= 3  mode=reachable  p(rotation)=1/3  pi=(3, 3, 1)  seed=4  counts=[2, 1]  bound=4  shortest=4
+parity  n= 3  mode=reachable  p(rotation)=2/3  pi=(3, 3, 2)  seed=5  counts=[2, 1]  bound=4  shortest=4
+parity  n= 5  mode=all  p(rotation)=1/2  pi=(6, 8, 4, 2, 1)  seed=11  counts=[10, 1, 0, 0]  bound=12  shortest=6
+parity  n= 5  mode=reachable  p(rotation)=1/2  pi=(6, 8, 4, 2, 1)  seed=11  counts=[4, 1, 0, 0]  bound=6  shortest=6
+parity  n= 5  mode=reachable  p(rotation)=1/3  pi=(21, 27, 9, 3, 1)  seed=31  counts=[4, 1, 0, 0]  bound=6  shortest=6
+parity  n= 5  mode=reachable  p(rotation)=2/3  pi=(21, 27, 18, 12, 8)  seed=47  counts=[4, 1, 0, 0]  bound=6  shortest=6
+parity  n= 7  mode=all  p(rotation)=1/2  pi=(22, 32, 16, 8, 4, 2, 1)  seed=43  counts=[42, 1, 0, 0, 0, 0]  bound=44  shortest=8
+parity  n= 7  mode=reachable  p(rotation)=1/2  pi=(22, 32, 16, 8, 4, 2, 1)  seed=43  counts=[6, 1, 0, 0, 0, 0]  bound=8  shortest=8
+parity  n= 7  mode=reachable  p(rotation)=1/3  pi=(183, 243, 81, 27, 9, 3, 1)  seed=274  counts=[6, 1, 0, 0, 0, 0]  bound=8  shortest=8
+parity  n= 7  mode=reachable  p(rotation)=2/3  pi=(165, 243, 162, 108, 72, 48, 32)  seed=431  counts=[6, 1, 0, 0, 0, 0]  bound=8  shortest=8
+parity  n= 9  mode=all  p(rotation)=1/2  pi=(86, 128, 64, 32, 16, 8, 4, 2, 1)  seed=171  counts=[170, 1, 0, 0, 0, 0, 0, 0]  bound=172  shortest=10
+parity  n= 9  mode=reachable  p(rotation)=1/2  pi=(86, 128, 64, 32, 16, 8, 4, 2, 1)  seed=171  counts=[8, 1, 0, 0, 0, 0, 0, 0]  bound=10  shortest=10
+parity  n= 9  mode=reachable  p(rotation)=1/3  pi=(1641, 2187, 729, 243, 81, 27, 9, 3, 1)  seed=2461  counts=[8, 1, 0, 0, 0, 0, 0, 0]  bound=10  shortest=10
+parity  n= 9  mode=reachable  p(rotation)=2/3  pi=(1389, 2187, 1458, 972, 648, 432, 288, 192, 128)  seed=3911  counts=[8, 1, 0, 0, 0, 0, 0, 0]  bound=10  shortest=10
+parity  n=11  mode=all  p(rotation)=1/2  pi=(342, 512, 256, 128, 64, 32, 16, 8, 4, 2, 1)  seed=683  counts=[682, 1, 0, 0, 0, 0, 0, 0, 0, 0]  bound=684  shortest=12
+parity  n=11  mode=reachable  p(rotation)=1/2  pi=(342, 512, 256, 128, 64, 32, 16, 8, 4, 2, 1)  seed=683  counts=[10, 1, 0, 0, 0, 0, 0, 0, 0, 0]  bound=12  shortest=12
+parity  n=11  mode=reachable  p(rotation)=1/3  pi=(14763, 19683, 6561, 2187, 729, 243, 81, 27, 9, 3, 1)  seed=22144  counts=[10, 1, 0, 0, 0, 0, 0, 0, 0, 0]  bound=12  shortest=12
+parity  n=11  mode=reachable  p(rotation)=2/3  pi=(12117, 19683, 13122, 8748, 5832, 3888, 2592, 1728, 1152, 768, 512)  seed=35327  counts=[10, 1, 0, 0, 0, 0, 0, 0, 0, 0]  bound=12  shortest=12
+enlarged parity  n=9  mode=monotone  counts=[41, 1, 0, 0, 0, 0, 0, 0]  bound=43  shortest=10
+enlarged parity  n=9  mode=reachable  pi=(129, 192, 96, 48, 24, 12, 6, 3, 1)  seed=256  counts=[170, 1, 0, 0, 0, 0, 0, 0]  j=0 lower bound=15  bound=172  shortest=10
+enlarged parity  n=13  mode=monotone  counts=[183, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  bound=185  shortest=14
+enlarged parity  n=13  mode=reachable  pi=(2049, 3072, 1536, 768, 384, 192, 96, 48, 24, 12, 6, 3, 1)  seed=4096  counts=[2730, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  j=0 lower bound=63  bound=2732  shortest=14
+gated parity  states=12  shortest=4  two-letter deletions=3  monotone laws=4  checked seeds=16
+gated parity  states=20  shortest=6  two-letter deletions=3  monotone laws=4  checked seeds=24
+gated parity  states=28  shortest=8  two-letter deletions=3  monotone laws=4  checked seeds=32
+gated parity  states=36  shortest=10  two-letter deletions=3  monotone laws=4  checked seeds=40
+gated parity  states=44  shortest=12  two-letter deletions=3  monotone laws=4  checked seeds=48
+cycle/rank-two/unitary  n=4  tables=288  synchronizing=272  checked paths=816  longest=5
+random  n= 2  automata=40  checked seeds=80  max(bound-shortest)=4
+random  n= 3  automata=40  checked seeds=80  max(bound-shortest)=6
+random  n= 4  automata=40  checked seeds=80  max(bound-shortest)=10
+random  n= 5  automata=40  checked seeds=80  max(bound-shortest)=28
+random  n= 6  automata=40  checked seeds=80  max(bound-shortest)=39
+random  n= 7  automata=40  checked seeds=80  max(bound-shortest)=82

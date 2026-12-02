@@ -1,0 +1,32 @@
+python3 interval_loss.py
+k d : raw shortest; min loss; min drops >=d; min strict drops >=d under two laws; six-label integral mass (uniform single mode, constructed two modes per row)
+2 1 (7, 1, 1, (1, 1), (122, 7))
+3 1 (13, 3, 3, (5, 5), (914, 11))
+4 1 (31, 6, 6, (10, 10), (6390, 15))
+5 1 (41, 10, 10, (14, 14), (40606, 19))
+6 1 (71, 15, 15, (21, 21), (246898, 23))
+7 1 (85, 21, 21, (27, 27), (1453098, 27))
+8 1 (127, 28, 28, (36, 36), (8359406, 31))
+9 1 (145, 36, 36, (44, 44), (47265590, 35))
+8 1 (127, 28, 28, (36, 36), (8359406, 31))
+8 3 (127, 87, 14, (21, 21), (8359406, 31))
+16 1 (511, 120, 120, (136, 136), (6683349609438, 63))
+16 2 (511, 254, 107, (119, 119), (6683349609438, 63))
+16 6 (511, 730, 57, (65, 65), (6683349609438, 63))
+24 1 (1151, 276, 276, (300, 300), (3945827484130859470, 95))
+24 3 (1151, 847, 230, (253, 253), (3945827484130859470, 95))
+24 9 (1151, 2456, 119, (136, 136), (3945827484130859470, 95))
+32 1 (2047, 496, 496, (528, 528), (2062879502773284912109502, 127))
+32 4 (2047, 2036, 410, (434, 434), (2062879502773284912109502, 127))
+32 12 (2047, 5852, 214, (230, 230), (2062879502773284912109502, 127))
+Window rule from target k, uniform letters: N (minimum length, maximum length over ties)
+19 (127, 127)
+38 (511, 511)
+57 (1151, 1151)
+76 (2047, 2047)
+
+python3 polytope_progress.py
+Three states, unordered binary alphabets, strong and synchronizing: 120
+Accumulated construction: 120 strict containments, 720 strict subset gains, 720 two-letter window potentials, 1038 optimal windows with strict first-step gain
+Reset-word prefixes: 120 strict containments, 720 strict subset gains, 1080 prefix transitions and 360 exact terminal deficits
+Separated family n=3..12: all 4092 box vertices and all 10 reset lengths verified

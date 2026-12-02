@@ -1,0 +1,76 @@
+python3 anchor_distances.py
+Cerny n=5: min_sum=23 anchor=0 greedy_length=16
+Cerny n=8: min_sum=106 anchor=0 greedy_length=49
+Cerny n=12: min_sum=381 anchor=0 greedy_length=121
+Cerny n=16: min_sum=932 anchor=0 greedy_length=225
+Cerny n=24: min_sum=3246 anchor=0 greedy_length=529
+Cerny n=32: min_sum=7816 anchor=0 greedy_length=961
+Two monotone shifts n=12: anchor=0 sum=66 greedy_length=11
+Binary n=3: checked 1173 automaton/target combinations reachable from every pair
+
+python3 fiber_budget.py
+seven-state strongly connected example: ranks=(6,6,6), z=2, b is the second letter, F={2,5}, return=aa, distances=(1,5,0,4,2,0,3), bound=31
+word=baacbaacbaaccb, stage triples (initial rank, travel, final rank)=[(6, 1, 3), (3, 1, 2), (2, 2, 1)]
+split endpoint N=5: all ranks=4, shortest=8, constructed=8, budget=12
+split endpoint N=6: all ranks=5, shortest=13, constructed=13, budget=18
+split endpoint N=7: all ranks=6, shortest=19, constructed=19, budget=25
+split endpoint N=8: all ranks=7, shortest=26, constructed=26, budget=33
+split endpoint N=9: all ranks=8, shortest=34, constructed=34, budget=42
+split endpoint N=10: all ranks=9, shortest=43, constructed=43, budget=52
+adjacent swaps n=3..11: construction attains binomial(n,2)+n-2
+extra state N=5..10: all full certificates fail; one exception suffices, full words replayed
+Cerny n=4..14: no certificate; all 729 three-state binary automata: 906 certificates; 150 random ternary automata n=4..8: 315 certificates
+
+python3 portal_budget.py
+1 1 1 1 1 1
+2 4 4 4 4 2
+3 8 8 8 4 2
+4 13 13 13 4 2
+5 19 19 19 4 2
+6 26 26 26 4 2
+7 34 34 34 4 2
+8 43 43 43 4 2
+9 53 53 53 4 2
+10 64 64 64 4 2
+11 76 76 76 4 2
+12 89 89 89 4 2
+13 103 103 103 4 2
+14 118 118 118 4 2
+15 134 134 134 4 2
+16 151 151 151 4 2
+17 169 169 169 4 2
+
+python3 cut_vc.py
+five-state example: ranks=(4,4), target=2, anchor=3
+fibers=20, complement pairs=10, shortest word to target=aaaabba
+triple=(0, 1, 2) missing=101
+triple=(0, 1, 4) missing=111
+triple=(0, 2, 4) missing=011,111
+triple=(1, 2, 4) missing=011,111
+fiber={1,0} word=ababba
+fiber={1,2} word=aabbabba
+fiber={1,4} word=bbababba
+checks passed: Cerny n=3..9 and 60 random binary automata, all anchors
+seven-state example: all 49 target/anchor pairs shatter a triple
+target=3 anchor=1 shattered triples=[(0, 2, 4), (2, 3, 4), (2, 4, 5)], cuts=23, bound=25, projected bound=32
+lifts m=1,2,3,4,6: N=5m+2, ranks=4m+2, shattered triples=2m^2+m, max d=1
+
+python3 route_budget.py
+n=5 weights=(1, 1) monotone length=7 certified bound=20
+n=5 weights=(7, 2) monotone length=7 certified bound=20
+n=5 weights=(3, 11) monotone length=7 certified bound=20
+n=7 weights=(1, 1) monotone length=11 certified bound=48
+n=7 weights=(7, 2) monotone length=11 certified bound=48
+n=7 weights=(3, 11) monotone length=11 certified bound=48
+prefix with one hole: n=4 fibers=16 corridor=11 length=8
+prefix with one hole: n=7 fibers=128 corridor=29 length=26
+prefix with one hole: n=12 fibers=4096 corridor=79 length=76
+prefix with one hole: n=25 fibers=33554432 corridor=326 length=323
+prefix with one hole: n=40 fibers=1099511627776 corridor=821 length=818
+nonuniform interior: n=5 internal weights=(3, 2) length=6 bound=36
+nonuniform interior: n=5 internal weights=(1, 4) length=6 bound=36
+nonuniform interior: n=8 internal weights=(3, 2) length=12 bound=105
+nonuniform interior: n=8 internal weights=(1, 4) length=12 bound=105
+nonuniform interior: n=11 internal weights=(3, 2) length=18 bound=210
+nonuniform interior: n=11 internal weights=(1, 4) length=18 bound=210
+additional permutation: n=9 length=39

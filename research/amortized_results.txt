@@ -1,0 +1,85 @@
+$ python3 -B reachable_diameter_jump.py
+N first-drop exits checked min_D_after max_D_after optimal_length max_optimal_segment
+12 12 4 5 8 3
+18 18 9 11 18 4
+24 24 16 19 32 5
+30 30 25 29 50 6
+36 36 36 41 72 7
+60 60 100 109 200 11
+120 120 400 419 800 21
+180 180 900 929 1800 31
+
+$ python3 -B binary_strong_jump.py
+raw_states initial_diameter least_first_drop_diameter longest_good_stage
+72 3 15 22
+108 3 38 34
+144 3 73 46
+216 3 179 70
+288 3 333 94
+
+$ python3 -B periodic_returns.py
+three-state periodic words and invariant starts: 15318 diameter rises: 0
+four-state tight return: length 2, first drop 1, diameter 1 -> 2
+n actual_drops word_length longest_first_drop maximum_true_pair_distance
+26 25 281 17 36
+29 28 352 19 43
+32 31 431 21 54
+35 34 518 23 63
+38 37 613 25 76
+41 40 716 27 88
+44 43 827 29 102
+47 46 946 31 115
+50 49 1073 33 132
+53 52 1208 35 147
+56 55 1351 37 166
+59 58 1502 39 183
+62 61 1661 41 204
+65 64 1828 43 223
+68 67 2003 45 246
+71 70 2186 47 267
+74 73 2377 49 292
+92 91 3691 61 454
+122 121 6521 81 804
+182 181 14581 121 1804
+302 301 40301 201 5004
+
+$ python3 -B dense_original_route.py
+n longest_first_drop diameter_decrease_on_longest longest_first_half
+26 95 16 26
+62 831 132 62
+92 2151 347 92
+122 4071 662 122
+182 9711 1592 182
+242 17751 2922 242
+302 28191 4652 302
+n 4001 verified round maps on 12 widths
+n 4097 verified round maps on 12 widths
+n 7997 verified round maps on 12 widths
+
+$ python3 -B localized_velocity.py
+n min_mean_speed max_mean_speed maximum_additive_error_over_n pair_diameter
+26 26/9 13/4 0.3905 36
+32 32/11 16/5 0.4219 54
+47 47/16 47/15 0.4649 115
+62 62/21 31/10 0.487 204
+92 92/31 46/15 0.5095 454
+122 122/41 61/20 0.5208 804
+182 182/61 91/30 0.5323 1804
+302 302/101 151/50 0.5416 5004
+parity: n distance_between_0_and_1
+25 64
+49 256
+73 576
+97 1024
+121 1600
+independent-control replay: n steps max_ceil_error minimum_gap final_span
+902 60067 5 200 401
+
+$ python3 -B quotient_kernels.py
+word depth, synchronizing machines, all orders of reduction checked: 1 804
+word depth, synchronizing machines, all orders of reduction checked: 2 804
+sharp unary chain: 2..15 states
+anchors, physical states, final quotient, tail cost: 2 21 7 1
+anchors, physical states, final quotient, tail cost: 3 40 10 1
+anchors, physical states, final quotient, tail cost: 4 65 13 1
+dense family cores discrete through depth 3 for n=26,62,122,182

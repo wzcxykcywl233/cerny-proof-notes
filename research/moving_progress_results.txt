@@ -1,0 +1,56 @@
+python3 moving_clock.py
+two cycles 2+3: each rank 4, shortest 5, worst target 7
+two cycles 3+4: each rank 6, shortest 10, worst target 13
+two cycles 4+5: each rank 8, shortest 17, worst target 21
+two cycles 5+6: each rank 10, shortest 26, worst target 31
+two cycles 6+7: each rank 12, shortest 37, worst target 43
+two cycles 7+8: each rank 14, shortest 50, worst target 57
+two cycles 8+9: each rank 16, shortest 65, worst target 73
+two-cycle checks (n<=18): 34 synchronizing pairs, 30 nonsynchronizing pairs; 452 target-specific shortest lengths verified
+general contact checks: 280 seeded instances, 212 connected orbital graphs
+
+python3 predecessor_budget.py
+twin-input two-letter classification: checked all 6082 tables up to six states modulo letter swap
+finite check: all 729 ordered three-state binary machines, 108 strongly connected synchronizing machines with nested binary preimages
+additional comparisons: 500 tables, 4 strongly connected synchronizing tables with the binary criterion
+
+python3 rank_wait.py
+All nonempty subsets reachable; pair and subset BFS agree for n=2..13.
+Both rank-(N-1) letters, N=5..13: exhaustive greedy choices cost G(N-1) or G(N-1)+1.
+All exact grid phases and 1+epsilon guarantees checked for n=2..130.
+n=40 exact greedy=2702 2-local=1578 5/4-local=2446
+n=64 exact greedy=8706 2-local=4062 5/4-local=6418
+n=128 exact greedy=42178 2-local=16318 5/4-local=26162
+n=255 exact greedy=197110 2-local=64642 5/4-local=104172
+n=256 exact greedy=199426 2-local=65406 5/4-local=105586
+power of two n=4 shortest-segment greedy=10 optimal=9
+power of two n=8 shortest-segment greedy=62 optimal=49
+power of two n=16 shortest-segment greedy=338 optimal=225
+power of two n=32 shortest-segment greedy=1746 optimal=961
+power of two n=64 shortest-segment greedy=8706 optimal=3969
+power of two n=128 shortest-segment greedy=42178 optimal=16129
+power of two n=256 shortest-segment greedy=199426 optimal=65025
+n=6 B(2)=15 sum_B=32 constructed=25
+n=10 B(2)=45 sum_B=127 constructed=81
+n=20 B(2)=190 sum_B=734 constructed=361
+n=40 B(2)=780 sum_B=3924 constructed=1521
+n=80 B(2)=3160 sum_B=19836 constructed=6241
+n=160 B(2)=12720 sum_B=96394 constructed=25281
+
+python3 block_transport.py
+m n first-crossing min/max shortest-j rule; explicit-linear-length-to-first-zero
+6 12 13 21 26 35
+7 14 22 25 31 41
+8 16 25 29 36 48
+9 18 37 33 41 54
+10 20 41 37 46 61
+11 22 56 41 51 67
+12 24 61 45 56 74
+13 26 79 49 61 80
+14 28 85 53 66 87
+15 30 106 57 71 93
+16 32 113 61 76 100
+17 34 137 65 81 106
+18 36 145 69 86 113
+24 48 265 93 116 152
+32 64 481 125 156 204
