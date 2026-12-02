@@ -427,3 +427,7 @@ E_B(H)=3\operatorname{rt}(A).
 ## 第 45 节　从原始转移选出可付费的后缀
 
 [带树周期核心的二次路线、秩五门槛及同余归约](core_route_reduction/index.md)
+
+## 第 46 节　任意字母表的九态秩五界
+
+[九态 64 步的完整分类、五点加权复核与形式化范围](nine_state_rank_five/index.md)
