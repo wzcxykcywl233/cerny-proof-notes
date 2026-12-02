@@ -423,3 +423,7 @@ E_B(H)=3\operatorname{rt}(A).
 ## 第 44 节　真实像的包含扩张与整条路线
 
 [本次证明与验证索引](six_hour_image_extension/index.md) · [Left to Solve 的交叉验证、五态贪心反例与秩五推论](six_hour_image_extension/left_to_solve_followup.md)
+
+## 第 45 节　从原始转移选出可付费的后缀
+
+[带树周期核心的二次路线、秩五门槛及同余归约](core_route_reduction/index.md)

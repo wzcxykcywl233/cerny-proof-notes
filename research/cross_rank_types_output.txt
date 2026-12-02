@@ -1,0 +1,7 @@
+circle count 2, connected/coconnected shapes 0, strong union 0, remaining obstructions 0, quotient counts
+circle count 3, connected/coconnected shapes 0, strong union 0, remaining obstructions 0, quotient counts
+circle count 4, connected/coconnected shapes 1, strong union 0, remaining obstructions 0, quotient counts
+circle count 5, connected/coconnected shapes 8, strong union 1, remaining obstructions 0, quotient counts 5->1
+circle count 6, connected/coconnected shapes 68, strong union 4, remaining obstructions 0, quotient counts 5->2 6->2
+circle count 7, connected/coconnected shapes 662, strong union 16, remaining obstructions 0, quotient counts 5->10 6->4 7->2
+circle count 8, connected/coconnected shapes 9888, strong union 75, remaining obstructions 0, quotient counts 5->39 6->26 7->4 8->6
