@@ -443,3 +443,7 @@ E_B(H)=3\operatorname{rt}(A).
 ## 第 49 节　按合并后留下的实际配置选择下一段
 
 [一般原表的选路界、秩六从十二态起的手稿平方界及本地 Lean 核验](survivor_return_routes/index.md)
+
+## 第 50 节　从实际余像计算长等待与整条路线
+
+[一般选路的原字定价、五点短词、低秩平方界及完整复核](actual_cut_routes/index.md)
