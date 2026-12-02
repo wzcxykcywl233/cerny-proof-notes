@@ -431,3 +431,7 @@ E_B(H)=3\operatorname{rt}(A).
 ## 第 46 节　任意字母表的九态秩五界
 
 [九态 64 步的完整分类、五点加权复核与形式化范围](nine_state_rank_five/index.md)
+
+## 第 47 节　用合并后的余像选路，及八态秩五的平方界
+
+[随状态数与入口秩增长的逐段界、达到同阶的无穷族、八态 49 步及十态以上的 Lean 定理](return_depth_routes/index.md)
