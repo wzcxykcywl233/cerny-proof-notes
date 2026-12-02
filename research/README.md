@@ -435,3 +435,7 @@ E_B(H)=3\operatorname{rt}(A).
 ## 第 47 节　用合并后的余像选路，及八态秩五的平方界
 
 [随状态数与入口秩增长的逐段界、达到同阶的无穷族、八态 49 步及十态以上的 Lean 定理](return_depth_routes/index.md)
+
+## 第 48 节　秩六原字、秩五短词和双漏点的反向合并
+
+[秩六从十五态起的平方界、任意固定余量的逐段证明与 Lean 复核](rank_six_returns/index.md)
