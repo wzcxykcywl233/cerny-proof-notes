@@ -593,6 +593,9 @@ class Constructor:
                                     paid_edge_max=max(e.proof.cost for e in self.old.edges())))
             return
 
+    def crossing_edge(self, target):
+        return next(e for e in self.old.edges() if e.tail not in target and e.head in target)
+
     def run(self, use_coarse=False):
         while partition_size(self.part) > 1:
             self.build_layer(use_coarse)
@@ -600,7 +603,7 @@ class Constructor:
         segments = []
         gain_sizes = []
         while len(target) < self.tab.r:
-            edge = next(x for x in self.old.edges() if x.tail not in target and x.head in target)
+            edge = self.crossing_edge(target)
             word = self.alg.choose(edge.proof, target)
             before = len(target)
             row = self.tab.project(word)
