@@ -1,0 +1,12 @@
+all transitive metabelian unordered distinct pairs n=3, |derived|:(count,max actual length) = {1: (3, 2), 3: (9, 4)}
+all transitive metabelian unordered distinct pairs n=4, |derived|:(count,max actual length) = {1: (18, 3), 2: (36, 3), 4: (48, 5)}
+all transitive metabelian unordered distinct pairs n=5, |derived|:(count,max actual length) = {1: (60, 4), 5: (900, 8)}
+C2 wr C3, n=6, |derived|=4, exact endpoint-marginal word cost=11, theorem=32
+C3 wr C4, n=12, |derived|=27, exact endpoint-marginal word cost=35, theorem=115
+C2 wr C5, n=10, |derived|=16, exact endpoint-marginal word cost=23, theorem=76
+C3 wr C5, n=15, |derived|=81, exact endpoint-marginal word cost=42, theorem=148
+C2 wr C6, n=12, |derived|=32, exact endpoint-marginal word cost=27, theorem=93
+affine F_7, two genuine-slope generators, |derived|=7, all-point word cost=6, theorem=12
+affine F_13, two genuine-slope generators, |derived|=13, all-point word cost=10, theorem=24
+affine F_29, two genuine-slope generators, |derived|=29, all-point word cost=12, theorem=56
+affine F_101, two genuine-slope generators, |derived|=101, all-point word cost=18, theorem=200

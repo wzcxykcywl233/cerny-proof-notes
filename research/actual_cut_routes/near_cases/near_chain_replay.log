@@ -1,0 +1,6 @@
+r=3 e=5 d=5 lower=10 shortest=13 replay=15
+r=4 e=5 d=5 lower=15 shortest=20 replay=25
+r=5 e=5 d=5 lower=20 shortest=27 replay=37
+r=5 e=7 d=7 lower=28 shortest=35 replay=45
+r=7 e=6 d=6 lower=36 shortest=51 replay=73
+r=8 e=8 d=8 lower=56 shortest=79 replay=106

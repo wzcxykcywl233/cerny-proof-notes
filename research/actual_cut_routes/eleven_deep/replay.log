@@ -1,0 +1,15 @@
+outside: 72000 nodes, 0 residuals, paid maximum 95
+quotient: 76278 nodes, 0 residuals, paid maximum 100
+stable: 580020 nodes, 0 residuals, paid maximum 100
+two: 1111349 nodes, 0 residuals, paid maximum 100
+three: 149915 nodes, 0 residuals, paid maximum 100
+exception: 149320 nodes, 841 residuals, paid maximum 100
+exception: 841 menus, 302760 physical completions, 0 unresolved
+four: 78999 nodes, 20 residuals, paid maximum 100
+four: 20 menus, 12000 physical completions, 0 unresolved
+five: 159442 nodes, 1029 residuals, paid maximum 100
+five: 1029 menus, 617400 physical completions, 0 unresolved
+saturated: 1143625 nodes, 240 residuals, paid maximum 100
+saturated: 240 menus, 144000 physical completions, 0 unresolved
+family done 357 initial 4146 late 2332334 trials 0 fail
+All eleven-state deep branches passed

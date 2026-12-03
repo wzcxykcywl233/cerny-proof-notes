@@ -1,0 +1,15 @@
+/private/tmp/cc50_raw_bridge/TerminalTable.lean:16:0: warning: automatically included section variable(s) unused in theorem `TerminalTable.eval`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'TerminalTable.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalEntry.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalOutside.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreRawAll.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreQuadratic.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreQuadratic.letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreDepthCriterion.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreDepthCriterion.word' depends on axioms: [propext, Classical.choice, Quot.sound]

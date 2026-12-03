@@ -1,0 +1,12 @@
+S3 all subsets and right shifts pass, number attaining positive lower bound 198
+D8 all subsets and right shifts pass, number attaining positive lower bound 744
+Q8 all subsets and right shifts pass, number attaining positive lower bound 424
+D10 all subsets and right shifts pass, number attaining positive lower bound 1930
+D12 all subsets and right shifts pass, number attaining positive lower bound 5388
+AGL over F2, dimension 2 all points and all shifts checked; length 2
+AGL over F2, dimension 3 all points and all shifts checked; length 3
+AGL over F2, dimension 4 all points and all shifts checked; length 4
+AGL over F2, dimension 5 all points and all shifts checked; length 5
+AGL over F2, dimension 6 all points and all shifts checked; length 6
+AGL over F2, dimension 7 all points and all shifts checked; length 7
+AGL over F2, dimension 8 all points and all shifts checked; length 8

@@ -1,0 +1,64 @@
+{
+  "states": 50,
+  "rank": 10,
+  "minimum_rank": 2,
+  "events": [
+    [
+      "gain",
+      0,
+      1,
+      2,
+      2
+    ],
+    [
+      "gain",
+      0,
+      2,
+      3,
+      3
+    ],
+    [
+      "gain",
+      0,
+      3,
+      4,
+      2
+    ],
+    [
+      "gain",
+      0,
+      4,
+      5,
+      3
+    ],
+    [
+      "fixed",
+      0,
+      5
+    ],
+    [
+      "fixed",
+      1,
+      5
+    ]
+  ],
+  "word": [
+    "entry",
+    "tick",
+    "left",
+    "entry",
+    "left",
+    "entry",
+    "tick",
+    "left",
+    "entry",
+    "left",
+    "entry"
+  ],
+  "word_length": 11,
+  "full_image": [
+    0,
+    1
+  ],
+  "physical_basis_size": 25
+}

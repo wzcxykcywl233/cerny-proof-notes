@@ -1,0 +1,5 @@
+/private/tmp/cc50_raw_bridge/AdjacentImageReach.lean:6:84: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AdjacentImageReach.lowReachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdjacentImageReach.sync' depends on axioms: [propext, Classical.choice, Quot.sound]

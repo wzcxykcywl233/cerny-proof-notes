@@ -1,0 +1,80 @@
+{
+  "N": 54,
+  "r": 8,
+  "first_middle": 1,
+  "weight_min": 1,
+  "weight_max": 17,
+  "layers": 2,
+  "word_length": 11,
+  "result": 8,
+  "events": [
+    {
+      "from": [
+        8
+      ],
+      "to": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "old_surplus": 11,
+      "new_surplus": 16,
+      "cell": 1,
+      "rotation": 6,
+      "word": [
+        "spin",
+        "spin",
+        "spin",
+        "spin",
+        "spin",
+        "spin",
+        "cell",
+        "f"
+      ]
+    },
+    {
+      "from": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "to": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "old_surplus": 16,
+      "new_surplus": 6,
+      "cell": 1,
+      "rotation": 0,
+      "word": [
+        "cell",
+        "f"
+      ]
+    }
+  ],
+  "word": [
+    "f",
+    "cell",
+    "f",
+    "spin",
+    "spin",
+    "spin",
+    "spin",
+    "spin",
+    "spin",
+    "cell",
+    "f"
+  ]
+}

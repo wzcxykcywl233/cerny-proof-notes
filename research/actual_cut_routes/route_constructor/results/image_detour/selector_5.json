@@ -1,0 +1,17 @@
+{
+  "N": 228,
+  "entry_length": 3,
+  "entry_rank": 5,
+  "address_width": 4,
+  "image_extension_lower_bound": 61,
+  "word_length": 72,
+  "final_raw_state": 27,
+  "forward_ranks": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "binary_word": "001101110011011011011100110101110110110111001101010110101110110110111001"
+}

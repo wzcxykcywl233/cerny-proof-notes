@@ -1,0 +1,3 @@
+'AnchorFlow.markedCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorFlow.practical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorGraphTable.certify' depends on axioms: [propext, Classical.choice, Quot.sound]

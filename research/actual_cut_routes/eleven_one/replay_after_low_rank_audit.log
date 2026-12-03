@@ -1,0 +1,38 @@
+Replay directory /var/folders/lf/yw5bp1yx27qch1pchdwzyvrr0000gn/T/tmp.03eRg7zhrB
+P6 F9 t3 look73190 bad0 max99
+P6 F10 t3 look81156 bad0 max100
+P6 F7 t3 look72000 bad0 max99
+P7 F10 t3 look219199 bad0 max100
+groups 16 cases 960 gates 328320 remaining 0
+family done 4 initial 200 late 230400 trials 0 fail
+family done 22 initial 1230 late 1578562 trials 110 fail
+cases 110 checked 190080 direct 186912 paid 2376 pin 0 remaining 2616
+2616 tested 28788336 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+family done 22 initial 1320 late 1895988 trials 315 fail
+cases 315 checked 590400 direct 581900 paid 8158 pin 0 remaining 5378
+5378 tested 61654633 trials 458 fail
+458 tested 87282456 trials 0 fail
+0 tested 0 trials 0 fail
+family done 6 initial 320 late 505190 trials 137 fail
+cases 137 checked 264960 direct 260120 paid 5184 pin 0 remaining 2720
+2720 tested 29770043 trials 463 fail
+463 tested 108269175 trials 5 fail
+5 tested 11012100 trials 0 fail
+family done 60 initial 3092 late 3183840 trials 0 fail
+family done 56 initial 2026 late 5355580 trials 0 fail
+family done 22 initial 401 late 4070235 trials 9 fail
+cases 9 checked 40320 direct 39576 paid 213 pin 0 remaining 915
+915 tested 13462217 trials 126 fail
+126 tested 43985523 trials 0 fail
+0 tested 0 trials 0 fail
+family done 6 initial 23 late 1260243 trials 4 fail
+cases 4 checked 11520 direct 11284 paid 114 pin 4 remaining 184
+184 tested 2078728 trials 38 fail
+38 tested 23564578 trials 2 fail
+2 tested 27546144 trials 0 fail
+family done 63 initial 4806 late 3451068 trials 60 fail
+family done 57 initial 256 late 441128 trials 0 fail
+family done 240 initial 1552 late 768672 trials 0 fail
+Every physical branch fits 100

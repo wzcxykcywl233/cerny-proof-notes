@@ -1,0 +1,24 @@
+Replay directory /var/folders/lf/yw5bp1yx27qch1pchdwzyvrr0000gn/T/tmp.M7WJVzTGNB
+in 0 shard 0 classes 7362 direct 7044 w 35244 pin 1708 residual 640
+640 tested 11167095 trials 148 fail
+148 tested 146310898 trials 10 fail
+10 tested 164861744 trials 0 fail
+in 1 shard 0 classes 2484 direct 2320 w 17768 pin 4615 residual 920
+920 tested 15133056 trials 206 fail
+206 tested 228659603 trials 12 fail
+12 tested 251316300 trials 0 fail
+P5 F6 t3 look72000 bad5 max83
+menus 5 physical 3000 bad 0
+P6 F7 t3 look401146 bad426 max86
+menus 426 physical 255600 bad 0
+P6 F8 t3 look1583562 bad26940 max90
+menus 26940 physical 16164000 bad 5
+P4 F5 t3 look72000 bad0 max71
+menus 0 physical 0 bad 0
+1440 cases, 1440 direct, 0 weighted, 0 pins, 0 unpaid
+cases 1 checked 241920 direct 223019 paid 32450 pin 1348 remaining 8
+8 tested 0 trials 0 fail
+P4 F11 t1 look92893 bad0 max81
+P3 F11 t1 look72000 bad0 max81
+P6 F9 t3 look698838 bad0 max81
+All ten-state branches in ten_one_deep.md passed

@@ -1,0 +1,8 @@
+/private/tmp/cc50_raw_bridge/AdjacentImagePotential.lean:109:34: warning: This simp argument is unused:
+  Nat.zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_sub_cancel, Nat.add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AdjacentImagePotential.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

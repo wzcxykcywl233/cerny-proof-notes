@@ -1,0 +1,31 @@
+vertices 1 unlabeled 1 new cores 1
+vertices 2 unlabeled 2 new cores 1
+vertices 3 unlabeled 4 new cores 1
+vertices 4 unlabeled 11 new cores 1
+vertices 5 unlabeled 34 new cores 2
+vertices 6 unlabeled 156 new cores 2
+vertices 7 unlabeled 1044 new cores 10
+core n=1 mask=0 chi=1
+core n=2 mask=1 chi=2
+core n=3 mask=7 chi=3
+core n=4 mask=63 chi=4
+core n=5 mask=236 chi=3
+core n=5 mask=1023 chi=5
+core n=6 mask=7915 chi=4
+core n=6 mask=32767 chi=6
+core n=7 mask=104096 chi=3
+core n=7 mask=241524 chi=4
+core n=7 mask=255574 chi=4
+core n=7 mask=255605 chi=4
+core n=7 mask=255662 chi=4
+core n=7 mask=255734 chi=4
+core n=7 mask=257905 chi=4
+core n=7 mask=515807 chi=5
+core n=7 mask=515820 chi=4
+core n=7 mask=2097151 chi=7
+rank 2 bound t+1*(t+N)-1 (sharp affine envelope already at T=2 : yes)
+rank 3 bound t+3*(t+N)-5 (sharp affine envelope already at T=3 : yes)
+rank 4 bound t+6*(t+N)-14 (sharp affine envelope already at T=4 : yes)
+rank 5 bound t+11*(t+N)-34 (sharp affine envelope already at T=5 : yes)
+rank 6 bound t+18*(t+N)-69 (sharp affine envelope already at T=6 : yes)
+rank 7 bound t+34*(t+N)-165 (sharp affine envelope already at T=7 : yes)

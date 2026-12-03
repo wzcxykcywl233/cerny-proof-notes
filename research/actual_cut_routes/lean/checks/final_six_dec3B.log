@@ -1,0 +1,679 @@
+/private/tmp/cc50main/release/lean/SaturatedRows.lean:25:43: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tally, Finsupp.finsetSum_apply, atom, miss]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MooreUnit.first_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreUnit.physical_or_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreUnit.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoorePhysical.actual_or_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoorePhysical.read_color' depends on axioms: [Quot.sound]
+'MoorePhysical.factor_sync' depends on axioms: [Quot.sound]
+'MooreFlag.from_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreFlag.from_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreFlag.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/DepthPools.lean:15:0: warning: automatically included section variable(s) unused in theorem `DepthPools.inside`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/DepthPools.lean:47:0: warning: automatically included section variable(s) unused in theorem `DepthPools.cost`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DepthPools.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthPools.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalOrbitLayers.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalOrbitLayers.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalOrbitLayers.syncBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThickOrbitLayers.packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThickOrbitLayers.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThickOrbitLayers.sumBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedPrices.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedLayers.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedLayers.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/SaturatedPencil.lean:29:2: warning: Try `simp at read` instead of `simpa using read`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc50main/release/lean/SaturatedPencil.lean:52:15: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atom, bad.1.symm, bad.2.symm, ne.symm] at read
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/private/tmp/cc50main/release/lean/SaturatedPencil.lean:55:15: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atom, bad.1.symm, bad.2.symm, ne] at read
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SaturatedPencil.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedEdge.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedEdge.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/SaturatedPhysical.lean:17:0: warning: automatically included section variable(s) unused in theorem `SaturatedPhysical.swap`:
+  [Fintype Q]
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/SaturatedPhysical.lean:20:0: warning: automatically included section variable(s) unused in theorem `SaturatedPhysical.passive`:
+  [Fintype Q]
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'SaturatedPhysical.commonEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/SaturatedQuotient.lean:10:0: warning: automatically included section variable(s) unused in theorem `SaturatedQuotient.trivial`:
+  [Fintype Q]
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'SaturatedQuotient.trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedQuotient.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedRaw.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedRaw.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedRaw.literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/AbsorbingRoute.lean:30:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'AbsorbingRoute.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PhysicalOrbitPrice.lean:91:0: warning: automatically included section variable(s) unused in theorem `PhysicalOrbitPrice.fromBudget`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PhysicalOrbitPrice.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalOrbitPrice.syncBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/BlockOrbitGraph.lean:23:0: warning: automatically included section variable(s) unused in theorem `BlockOrbitGraph.stable`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype C]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype C] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/BlockOrbitGraph.lean:36:0: warning: automatically included section variable(s) unused in theorem `BlockOrbitGraph.chosen`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/BlockOrbitGraph.lean:80:0: warning: automatically included section variable(s) unused in theorem `BlockOrbitGraph.widen`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype C]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype C] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'BlockOrbitGraph.fromOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/BlockOrbitPrice.lean:7:0: warning: automatically included section variable(s) unused in theorem `BlockOrbitPrice.edgeBill`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype C]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype C] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'BlockOrbitPrice.fromBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/BlockShellBudget.lean:15:0: warning: automatically included section variable(s) unused in theorem `BlockShellBudget.exit`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype C]
+  [DecidableEq C]
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype C] [DecidableEq C] [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'BlockShellBudget.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockShellBudget.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockShellBudget.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePaid.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePaid.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePaid.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePaid.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PaidBlockWalk.lean:13:8: warning: automatically included section variable(s) unused in theorem `PaidBlockWalk.mem_block`:
+  [DecidableEq I]
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/PaidBlockWalk.lean:20:0: warning: automatically included section variable(s) unused in theorem `PaidBlockWalk.increase`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PaidBlockWalk.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidBlockWalk.priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PaidFibreKernel.lean:13:13: warning: This simp argument is unused:
+  Finsupp.finsetSum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atom, Finsupp.single_apply, Finsupp.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/private/tmp/cc50main/release/lean/PaidFibreKernel.lean:13:37: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atom, Finsupp.finsetSum_apply, Finsupp.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/private/tmp/cc50main/release/lean/PaidFibreKernel.lean:13:58: warning: This simp argument is unused:
+  Finsupp.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atom, Finsupp.finsetSum_apply, Finsupp.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/private/tmp/cc50main/release/lean/PaidFibreKernel.lean:25:0: warning: automatically included section variable(s) unused in theorem `PaidFibreKernel.paidSum`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PaidFibreKernel.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidFibreKernel.signedRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/CoarseReverseBudget.lean:15:0: warning: automatically included section variable(s) unused in theorem `CoarseReverseBudget.zeroHidden`:
+  [Fintype Q]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/CoarseReverseBudget.lean:22:0: warning: automatically included section variable(s) unused in theorem `CoarseReverseBudget.kernelSurvives`:
+  [Fintype Q]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/CoarseReverseBudget.lean:46:0: warning: automatically included section variable(s) unused in theorem `CoarseReverseBudget.drops`:
+  [Fintype Q]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CoarseReverseBudget.flagCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseReverseBudget.oneDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PaidPartition.lean:27:0: warning: automatically included section variable(s) unused in theorem `PaidPartition.expandBudget`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PaidPartition.closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/BlockMenuCutoff.lean:10:0: warning: automatically included section variable(s) unused in theorem `BlockMenuCutoff.coarsens`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/BlockMenuCutoff.lean:32:0: warning: automatically included section variable(s) unused in theorem `BlockMenuCutoff.physicalPrefix`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'BlockMenuCutoff.capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockMenuCutoff.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockMenuCutoff.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PaidProtectedPackets.lean:24:0: warning: automatically included section variable(s) unused in theorem `PaidProtectedPackets.protect`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/PaidProtectedPackets.lean:42:0: warning: automatically included section variable(s) unused in theorem `PaidProtectedPackets.oldBlocks`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/PaidProtectedPackets.lean:49:0: warning: automatically included section variable(s) unused in theorem `PaidProtectedPackets.coarsen`:
+  [Fintype C]
+  [DecidableEq C]
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] [DecidableEq C] [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PaidProtectedPackets.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidProtectedPackets.protect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidProtectedPackets.oldBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidProtectedPackets.coarsen' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PaidPhaseAdvance.lean:10:0: warning: automatically included section variable(s) unused in theorem `PaidPhaseAdvance.countBound`:
+  [DecidableEq I]
+  [DecidableEq C]
+  [Nonempty I]
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [DecidableEq C] [Nonempty I] [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/PaidPhaseAdvance.lean:20:0: warning: automatically included section variable(s) unused in theorem `PaidPhaseAdvance.canonical`:
+  [Nonempty I]
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PaidPhaseAdvance.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/DirectedComponents.lean:22:0: warning: automatically included section variable(s) unused in theorem `DirectedComponents.same`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/DirectedComponents.lean:56:0: warning: automatically included section variable(s) unused in theorem `DirectedComponents.onto`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/DirectedComponents.lean:108:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/private/tmp/cc50main/release/lean/DirectedComponents.lean:110:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'DirectedComponents.sinkSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidPhaseSeed.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidPhaseSeed.outgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidPhaseSeed.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitLocator.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitLocator.syncPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PaidArrowLocator.lean:12:0: warning: automatically included section variable(s) unused in theorem `PaidArrowLocator.simulate`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype C]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype C] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/PaidArrowLocator.lean:23:0: warning: automatically included section variable(s) unused in theorem `PaidArrowLocator.transport`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PaidArrowLocator.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidDoubling.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/UnequalBlockSplit.lean:50:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'UnequalBlockSplit.equalSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnequalBlockSplit.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/CoarsePhysicalSeed.lean:14:0: warning: automatically included section variable(s) unused in theorem `CoarsePhysicalSeed.actual`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/CoarsePhysicalSeed.lean:19:0: warning: automatically included section variable(s) unused in theorem `CoarsePhysicalSeed.inCore`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CoarsePhysicalSeed.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhysicalSeed.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhysicalSeed.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/DyadicRouteBill.lean:29:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc50main/release/lean/DyadicRouteBill.lean:18:0: warning: automatically included section variable(s) unused in theorem `DyadicRouteBill.unionDivisible`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/DyadicRouteBill.lean:31:44: warning: Variable name `pos` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _pos
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc50main/release/lean/DyadicRouteBill.lean:89:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'DyadicRouteBill.blockCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicRouteBill.unionDivisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicRouteBill.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockStageCost.capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockStageCost.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalRouteBill.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalRouteBill.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PricedInverseRoute.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PricedInverseRoute.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PricedInverseRoute.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/SaturatedSeparation.lean:13:0: warning: automatically included section variable(s) unused in theorem `SaturatedSeparation.append`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/SaturatedSeparation.lean:20:0: warning: automatically included section variable(s) unused in theorem `SaturatedSeparation.read`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/SaturatedSeparation.lean:79:0: warning: automatically included section variable(s) unused in theorem `SaturatedSeparation.reflect`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'SaturatedSeparation.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedSeparation.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PaidInverseCut.lean:11:0: warning: automatically included section variable(s) unused in theorem `PaidInverseCut.readAtom`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/PaidInverseCut.lean:29:31: warning: This simp argument is unused:
+  ← Finset.sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tally, map_sum, readAtom, S]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PaidInverseCut.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidInverseCut.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPaidCut.noCutDivides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPaidCut.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidTowerIteration.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/UniformPhaseData.lean:39:0: warning: automatically included section variable(s) unused in theorem `UniformPhaseData.fromRaw`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/UniformPhaseData.lean:57:0: warning: automatically included section variable(s) unused in theorem `UniformPhaseData.blockLower`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UniformPhaseData.fromRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformPhaseData.epochCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/CanonicalEpoch.lean:22:0: warning: automatically included section variable(s) unused in theorem `CanonicalEpoch.sizeCompat`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/CanonicalEpoch.lean:47:0: warning: automatically included section variable(s) unused in theorem `CanonicalEpoch.endAt`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CanonicalEpoch.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalUniformReset.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/DeepPointConnection.lean:10:0: warning: automatically included section variable(s) unused in theorem `DeepPointConnection.carries`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DeepPointConnection.deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongUniformReset.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/FirstCoarseLoss.lean:12:0: warning: automatically included section variable(s) unused in theorem `FirstCoarseLoss.tallied`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/FirstCoarseLoss.lean:15:0: warning: automatically included section variable(s) unused in theorem `FirstCoarseLoss.shortQuiet`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/FirstCoarseLoss.lean:34:81: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ret, row, reset, away.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FirstCoarseLoss.existsFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstCoarseLoss.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/MooreBaseline.lean:10:0: warning: automatically included section variable(s) unused in theorem `MooreBaseline.onto_of_mass`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/MooreBaseline.lean:21:0: warning: automatically included section variable(s) unused in theorem `MooreBaseline.factorPerm`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/MooreBaseline.lean:28:0: warning: automatically included section variable(s) unused in theorem `MooreBaseline.suffixes`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/MooreBaseline.lean:43:0: warning: automatically included section variable(s) unused in theorem `MooreBaseline.signedSource`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/MooreBaseline.lean:52:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MooreBaseline.suffixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreBaseline.signedSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/StableMooreBudget.lean:10:0: warning: automatically included section variable(s) unused in theorem `StableMooreBudget.factorKernel`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StableMooreBudget.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PhysicalMooreTypes.lean:14:0: warning: automatically included section variable(s) unused in theorem `PhysicalMooreTypes.dimension`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/PhysicalMooreTypes.lean:28:0: warning: automatically included section variable(s) unused in theorem `PhysicalMooreTypes.separates`:
+  [Fintype Q]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/PhysicalMooreTypes.lean:32:0: warning: automatically included section variable(s) unused in theorem `PhysicalMooreTypes.representatives`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc50main/release/lean/PhysicalMooreTypes.lean:64:18: warning: This simp argument is unused:
+  Ne.symm ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atom, ne] at bad
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PhysicalMooreTypes.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalMooreTypes.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalMooreTypes.types' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/PhysicalFirstAxis.lean:12:0: warning: automatically included section variable(s) unused in theorem `PhysicalFirstAxis.fromShape`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PhysicalFirstAxis.fromShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalFirstAxis.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedProbeMask.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChooseProbes.ternary_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChooseProbes.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChooseProbes.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/GroupedProbeCount.lean:15:0: warning: automatically included section variable(s) unused in theorem `GroupedProbeCount.rangeRoots`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'GroupedProbeCount.rangeRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupedProbeCount.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/RootedCloud.lean:8:5: warning: Variable name `bound` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _bound
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RootedCloud.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreGroupedCard.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreThresholdCore.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreThresholdCore.finance' depends on axioms: [propext, Quot.sound]
+'MooreNumericalReset.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreNumericalReset.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreRawStrong.returns_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreRawStrong.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/TerminalTable.lean:16:0: warning: automatically included section variable(s) unused in theorem `TerminalTable.eval`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'TerminalTable.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalOutside.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalEntry.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreRawAll.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreQuadratic.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreQuadratic.letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreDepthCriterion.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MooreDepthCriterion.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/AnchorPackets.lean:14:0: warning: automatically included section variable(s) unused in theorem `AnchorPackets.average`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AnchorPackets.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPackets.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPackets.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorFlow.markedCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorFlow.practical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorIteration.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPacketRaw.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPacketRaw.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/AnchorPacketTable.lean:35:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'AnchorPacketTable.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorGraphTable.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/AnchorBoundary.lean:24:26: warning: Variable name `yc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _yc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'AnchorBoundary.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorBoundary.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/AnchorWeight.lean:12:0: warning: automatically included section variable(s) unused in theorem `AnchorWeight.target`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AnchorWeight.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorWeight.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPhysical.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPhysical.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50main/release/lean/AnchorCut.lean:39:0: warning: automatically included section variable(s) unused in theorem `AnchorCut.realMass`:
+  [Fintype H]
+  [DecidableEq H]
+  [AddCommGroup H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [AddCommGroup H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AnchorCut.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorCut.realMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorCutRaw.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuffixTarget.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuffixTarget.one_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuffixTarget.add_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuffixTarget.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuffixPrune.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuffixPrune.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuffixPrune.rank_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularTwoCounts.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularTwoCounts.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built 80 local modules from source.

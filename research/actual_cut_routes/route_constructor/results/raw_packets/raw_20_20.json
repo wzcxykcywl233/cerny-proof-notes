@@ -1,0 +1,219 @@
+{
+  "N": 40,
+  "number_of_raw_letters": 820,
+  "letter_min_rank": 20,
+  "letter_max_rank": 21,
+  "word_length": 16,
+  "events": [
+    {
+      "size": 1,
+      "new_size": 3,
+      "letter": [
+        1,
+        0
+      ],
+      "score": 19
+    },
+    {
+      "size": 3,
+      "new_size": 5,
+      "letter": [
+        7,
+        0
+      ],
+      "score": 39
+    },
+    {
+      "size": 5,
+      "new_size": 7,
+      "letter": [
+        16,
+        7
+      ],
+      "score": 1
+    },
+    {
+      "size": 7,
+      "new_size": 8,
+      "letter": [
+        9,
+        2
+      ],
+      "score": 20
+    },
+    {
+      "size": 8,
+      "new_size": 10,
+      "letter": [
+        12,
+        0
+      ],
+      "score": 76
+    },
+    {
+      "size": 10,
+      "new_size": 15,
+      "letter": [
+        6,
+        0
+      ],
+      "score": 95
+    },
+    {
+      "size": 15,
+      "new_size": 21,
+      "letter": [
+        0,
+        1
+      ],
+      "score": 1
+    },
+    {
+      "size": 21,
+      "new_size": 22,
+      "letter": [
+        7,
+        2
+      ],
+      "score": 96
+    },
+    {
+      "size": 22,
+      "new_size": 27,
+      "letter": [
+        3,
+        10
+      ],
+      "score": 1
+    },
+    {
+      "size": 27,
+      "new_size": 28,
+      "letter": [
+        9,
+        12
+      ],
+      "score": 20
+    },
+    {
+      "size": 28,
+      "new_size": 29,
+      "letter": [
+        5,
+        0
+      ],
+      "score": 39
+    },
+    {
+      "size": 29,
+      "new_size": 31,
+      "letter": [
+        13,
+        2
+      ],
+      "score": 1
+    },
+    {
+      "size": 31,
+      "new_size": 32,
+      "letter": [
+        1,
+        2
+      ],
+      "score": 58
+    },
+    {
+      "size": 32,
+      "new_size": 35,
+      "letter": [
+        2,
+        0
+      ],
+      "score": 1
+    },
+    {
+      "size": 35,
+      "new_size": 36,
+      "letter": [
+        2,
+        11
+      ],
+      "score": 96
+    },
+    {
+      "size": 36,
+      "new_size": 40,
+      "letter": [
+        0,
+        0
+      ],
+      "score": 20
+    }
+  ],
+  "word": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      13,
+      2
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      12,
+      0
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      16,
+      7
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ]
+}

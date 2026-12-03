@@ -1,0 +1,68 @@
+Replay directory /var/folders/lf/yw5bp1yx27qch1pchdwzyvrr0000gn/T/tmp.PyuAehDs10
+cases 0 checked 0 direct 0 paid 0 pin 0 remaining 0
+0 of 0 physically possible residual rows
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+cases 44 checked 3984 direct 3984 paid 0 pin 0 remaining 0
+0 of 0 physically possible residual rows
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+cases 123 checked 0 direct 0 paid 0 pin 0 remaining 0
+0 of 0 physically possible residual rows
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+cases 55 checked 66768 direct 66100 paid 400 pin 0 remaining 528
+144 of 528 physically possible residual rows
+144 tested 2126420 trials 39 fail
+39 tested 22629286 trials 2 fail
+2 tested 0 trials 2 fail
+2 tested 3614832 trials 0 fail
+cases 0 checked 0 direct 0 paid 0 pin 0 remaining 0
+0 of 0 physically possible residual rows
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+cases 0 checked 0 direct 0 paid 0 pin 0 remaining 0
+0 of 0 physically possible residual rows
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+cases 3 checked 4368 direct 3996 paid 108 pin 0 remaining 360
+24 of 360 physically possible residual rows
+24 tested 391848 trials 12 fail
+12 tested 25906338 trials 8 fail
+8 tested 0 trials 8 fail
+8 tested 44678520 trials 0 fail
+cases 1 checked 1716 direct 1434 paid 156 pin 0 remaining 126
+0 of 126 physically possible residual rows
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+cases 0 checked 0 direct 0 paid 0 pin 0 remaining 0
+0 of 0 physically possible residual rows
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+0 tested 0 trials 0 fail
+P5 F8 t2 look84200 bad5 max82
+menus 5 physical 3000 bad 0
+P5 F7 t2 look73190 bad0 max80
+menus 0 physical 0 bad 0
+P5 F6 t2 look72595 bad0 max77
+menus 0 physical 0 bad 0
+P5 F1 t2 look72000 bad0 max66
+menus 0 physical 0 bad 0
+P4 F5 t2 look72000 bad0 max70
+menus 0 physical 0 bad 0
+P3 F4 t2 look72000 bad0 max54
+menus 0 physical 0 bad 0
+Every ten-state first-depth-zero branch passed

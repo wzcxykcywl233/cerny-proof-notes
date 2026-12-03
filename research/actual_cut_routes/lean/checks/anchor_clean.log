@@ -1,0 +1,53 @@
+/private/tmp/cc50_raw_bridge/AnchorBoundary.lean:24:26: warning: Variable name `yc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _yc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'AnchorBoundary.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorBoundary.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50_raw_bridge/AnchorWeight.lean:12:0: warning: automatically included section variable(s) unused in theorem `AnchorWeight.target`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AnchorWeight.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorWeight.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorIteration.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPhysical.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPhysical.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50_raw_bridge/AnchorCut.lean:39:0: warning: automatically included section variable(s) unused in theorem `AnchorCut.realMass`:
+  [Fintype H]
+  [DecidableEq H]
+  [AddCommGroup H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [AddCommGroup H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AnchorCut.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorCut.realMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorCutRaw.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorSymmetric.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorSymmetric.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50_raw_bridge/AnchorPackets.lean:14:0: warning: automatically included section variable(s) unused in theorem `AnchorPackets.average`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AnchorPackets.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPackets.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPackets.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPacketRaw.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorPacketRaw.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc50_raw_bridge/AnchorPacketTable.lean:35:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'AnchorPacketTable.route' depends on axioms: [propext, Classical.choice, Quot.sound]

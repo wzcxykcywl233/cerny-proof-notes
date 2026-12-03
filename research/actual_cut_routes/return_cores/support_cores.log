@@ -1,0 +1,6 @@
+n 1 complexes 1 self-cores 1 strict edges 0 bound t+0T-0
+n 2 complexes 2 self-cores 1 strict edges 1 bound t+1T-1
+n 3 complexes 5 self-cores 2 strict edges 3 bound t+3T-5
+n 4 complexes 20 self-cores 5 strict edges 14 bound t+8T-20
+n 5 complexes 180 self-cores 48 strict edges 233 bound t+24T-84
+n 6 complexes 16143 self-cores 7383 strict edges 68344 bound t+55T-234
