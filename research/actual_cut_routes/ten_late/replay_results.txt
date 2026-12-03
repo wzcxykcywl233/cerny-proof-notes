@@ -1,0 +1,60 @@
+orbits 2, second middle 0, processed 121, first rows 4210, candidate rows 24676, after prices 17802, fiber cases 1511704, after tails 1510536, after sections 19849, four lifts 88411/30584297, three lifts 2376783/9363384, original exit choices 116918592, improved returned fees 1225098, unresolved 0
+
+orbits 2, second middle 1, processed 121, first rows 4210, candidate rows 24828, after prices 19403, fiber cases 1541750, after tails 1520066, after sections 43395, four lifts 91911/63127295, three lifts 6381793/28967192, original exit choices 253214784, improved returned fees 4349320, unresolved 0
+
+orbits 2, second middle 2, processed 121, first rows 2823, candidate rows 7430824, after prices 45184, fiber cases 3058808, after tails 2859032, after sections 17230, four lifts 217402/37777458, three lifts 1067548/1332956, original exit choices 99027264, improved returned fees 180528, unresolved 0
+
+orbits 2, second middle 3, processed 121, first rows 2642, candidate rows 7506296, after prices 41896, fiber cases 2331240, after tails 2132712, after sections 1502, four lifts 165520/32757684, three lifts 924424/129132, original exit choices 9862656, improved returned fees 240050, unresolved 0
+
+orbits 3, second middle 0, processed 19, first rows 1992, candidate rows 4262, after prices 3527, fiber cases 69601, after tails 66863, after sections 6904, four lifts 143735/18188977, three lifts 819622/2385267, original exit choices 30504148, improved returned fees 290430, unresolved 0
+
+orbits 3, second middle 1, processed 19, first rows 1992, candidate rows 4276, after prices 3745, fiber cases 71525, after tails 68859, after sections 10420, four lifts 262112/39488603, three lifts 1351376/4568302, original exit choices 46439631, improved returned fees 575832, unresolved 0
+
+orbits 3, second middle 2, processed 19, first rows 1397, candidate rows 5078530, after prices 30287, fiber cases 497322, after tails 373286, after sections 15804, four lifts 343009/45003595, three lifts 1606100/5009323, original exit choices 63390336, improved returned fees 294516, unresolved 0
+
+orbits 3, second middle 3, processed 19, first rows 1306, candidate rows 5075606, after prices 44308, fiber cases 851836, after tails 745656, after sections 22962, four lifts 438510/82593781, three lifts 2821485/7427867, original exit choices 74986807, improved returned fees 368448, unresolved 0
+
+orbits 4, second middle 0, processed 4, first rows 358, candidate rows 350, after prices 350, fiber cases 1058, after tails 1046, after sections 346, four lifts 14517/1634483, three lifts 33162/50565, original exit choices 1436344, improved returned fees 1817, unresolved 0
+
+orbits 4, second middle 1, processed 4, first rows 358, candidate rows 350, after prices 350, fiber cases 1058, after tails 1054, after sections 378, four lifts 20684/2184771, three lifts 64686/223042, original exit choices 1927790, improved returned fees 4744, unresolved 0
+
+orbits 4, second middle 2, processed 4, first rows 251, candidate rows 949920, after prices 13462, fiber cases 36572, after tails 25684, after sections 2027, four lifts 89019/9220276, three lifts 192747/403660, original exit choices 8492848, improved returned fees 16280, unresolved 0
+
+orbits 4, second middle 3, processed 4, first rows 222, candidate rows 940472, after prices 23748, fiber cases 75564, after tails 62602, after sections 3416, four lifts 89710/15422343, three lifts 413263/959205, original exit choices 13603740, improved returned fees 20887, unresolved 0
+
+orbits 2 mode 1 families 121 initial 3800 switches 3800 separators 4264196 fiber cases 12426594 exit cases 0 unpaid 0
+
+orbits 2 mode 2 families 121 initial 28998 switches 0 separators 0 fiber cases 0 exit cases 0 unpaid 0
+
+orbits 3 mode 1 families 19 initial 624 switches 432 separators 443600 fiber cases 627364 exit cases 1544 unpaid 0
+
+orbits 3 mode 2 families 19 initial 3408 switches 3544 separators 3544 fiber cases 70152 exit cases 444 unpaid 0
+
+orbits 4 mode 1 families 4 initial 76 switches 16 separators 11776 fiber cases 7504 exit cases 342 unpaid 0
+
+orbits 4 mode 2 families 4 initial 302 switches 1220 separators 1220 fiber cases 3632 exit cases 308 unpaid 0
+
+orbits 4 mode 3 families 4 initial 154 switches 12008 separators 5225400 fiber cases 362868 exit cases 280 unpaid 0
+
+states 10, cheap 3, connector 0, singular 3, menus 1149, rank-five refined signatures 0, refined rows 0, rank-five bound 76, lower-rank signatures 495219, lower-rank over budget 0, lower-rank bound 76
+
+states 10, cheap 2, connector 4, singular 3, menus 4123, rank-five refined signatures 76, refined rows 27360, rank-five bound 82, lower-rank signatures 1777013, lower-rank over budget 0, lower-rank bound 80
+cheap witness completions 3236 unpaid 0
+
+physical quotient checks 153 raw completions 528/0 static nodes 3769 exact 264 failures 0 unresolved 0
+baseline menus 195175, remaining baseline menus 51, expensive baseline upper bound 86
+
+physical quotient checks 0 raw completions 0/0 static nodes 0 exact 0 failures 0 unresolved 0
+baseline menus 181370, remaining baseline menus 0, expensive baseline upper bound 81
+
+states 10, cheap 2, connector 0, singular 6, menus 1149, rank-five refined signatures 0, refined rows 0, rank-five bound 71, lower-rank signatures 495219, lower-rank over budget 0, lower-rank bound 71
+
+states 10, cheap 3, connector 0, singular 6, menus 1149, rank-five refined signatures 757, refined rows 272520, rank-five bound 89, lower-rank signatures 495219, lower-rank over budget 0, lower-rank bound 81
+witness checks 17798 unresolved 0 aligned 0 more witnesses 0
+
+states 10, cheap 2, connector 4, singular 6, menus 4123, rank-five refined signatures 1233, refined rows 443880, rank-five bound 91, lower-rank signatures 1777013, lower-rank over budget 12, lower-rank bound 82
+witness checks 182166 unresolved 0 aligned 492 more witnesses 53328
+
+two-way rank-five gate rows 512808, worst original cost 71
+rank-four gate rows 549855, fiber cases needing a further section 0, unresolved 0
+opposite gates in split triples: families 15, first rows 4748, further candidates 1034, prices needing fibers 123, fiber checks 2859, unresolved 0
