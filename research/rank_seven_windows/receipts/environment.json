@@ -1,0 +1,165 @@
+{
+  "lean": "leanprover/lean4:v4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "oma_sources": {
+    "R_CernyConjecture_cerny_conjecture_R1_H1_R1_H2_R1_H2_R1.lean": "b546c28ebebd6b2c1bda8baf9c7e594dfdec7c6befc9c92409e5d977394107fe",
+    "R_CernyConjecture_cerny_conjecture_R1_H1_R1_H2_R1.lean": "e81d477c00acac1be22af5e3d67792d50ae497e678f90b168445bf43aeec45c2",
+    "R_CernyConjecture_cerny_conjecture_R1_H1_R1.lean": "d9b566f0eef8b61c7f84842b6ff2b46ba47db25d7f517b7c6b726929fbd4b444",
+    "R_CernyConjecture_cerny_conjecture_R1.lean": "0371d118bbb31ef7171d5ae39885ad22e12e2212dd5d2650be1c17ce6a72fa80"
+  },
+  "prerequisites": {
+    "FinalAll": {
+      "path": "rank_six_windows/lean/FinalAll.lean",
+      "sha256": "8e9ea453092545e7be4f37f22f1551119fd85ac349f1dc9b04c7df4710e5e183"
+    },
+    "RankSixFromFourteen": {
+      "path": "rank_six_windows/lean/RankSixFromFourteen.lean",
+      "sha256": "c4b986b363c694675119c65857f6630624301348ca3462e0fd609b3cc39be231"
+    },
+    "DistanceLayers": {
+      "path": "rank_six_windows/lean/DistanceLayers.lean",
+      "sha256": "e972d4d03779f7c0bf501be2163e7d59fee1c8afbe40d8c8d8c8da7af477d9f5"
+    },
+    "ThirteenFrontier": {
+      "path": "rank_six_windows/lean/ThirteenFrontier.lean",
+      "sha256": "ec8fbfae8958ce518a121bbfb6a2a29dd9070299cdc8738091e91551363537ce"
+    },
+    "EarlyGraph": {
+      "path": "rank_six_thirteen/lean/EarlyGraph.lean",
+      "sha256": "debf5dfb48631ddaa80f2a8ad4b3be340ae5af6e163398418b38c67ea946e579"
+    },
+    "EarlyCycle": {
+      "path": "rank_six_thirteen/lean/EarlyCycle.lean",
+      "sha256": "c96a9908e142bbd23533d689a7bea4f924851ae3691b248df136b4e1d478bf80"
+    },
+    "EarlyClose": {
+      "path": "rank_six_thirteen/lean/EarlyClose.lean",
+      "sha256": "5c678c8a5dd3fc2359054fe863c5c4cf836863e44ff4b6087f98199b011e4ce7"
+    },
+    "DepthFour": {
+      "path": "rank_six_thirteen/lean/DepthFour.lean",
+      "sha256": "fced208d9c7998d25297c910b1f74b9afb7af04b80e04415e14c7ce9d858ec91"
+    },
+    "Crossed": {
+      "path": "rank_six_thirteen/lean/Crossed.lean",
+      "sha256": "7410580632e5e29e13133c6ea7e21b354d38c06fd5fb56c76c159517e509c662"
+    },
+    "FourSteps": {
+      "path": "rank_six_thirteen/lean/FourSteps.lean",
+      "sha256": "d58890ba9bb1690a7db55c5652023fbbe05680cdfc6619d9a50c8956c1652be1"
+    },
+    "FullThree": {
+      "path": "rank_six_thirteen/lean/FullThree.lean",
+      "sha256": "3344aad34cafecfe5149c2c7ba1638c5d121e05fd26b882eb1361796d6f6388f"
+    },
+    "WeightedFour": {
+      "path": "rank_six_thirteen/lean/WeightedFour.lean",
+      "sha256": "1f06c9fc7636aac11551d45c5dbdc5d9e12ec3bccedf428d6f8dce2f88005f8d"
+    },
+    "TargetRoute": {
+      "path": "rank_six_thirteen/lean/TargetRoute.lean",
+      "sha256": "50850fe9624ce0d5468d996fe32a409c5087b53ef55523cf9e4209cce9562a95"
+    },
+    "TightPair": {
+      "path": "rank_six_thirteen/lean/TightPair.lean",
+      "sha256": "2848f8600f2250b889be4181f97bce1b6fdb096deaea3507aad3a2d68fc9b9c3"
+    },
+    "ThirteenStrong": {
+      "path": "rank_six_thirteen/lean/ThirteenStrong.lean",
+      "sha256": "1a10625c02d3389616a56d3c3307b1a708ac8990f9788bd98769dc9787e9f8c5"
+    },
+    "TerminalThirteen": {
+      "path": "rank_six_thirteen/lean/TerminalThirteen.lean",
+      "sha256": "b98050362745a00f383c48c17a962721b747ac5e4a4d6c4ec3249e19e64ce491"
+    },
+    "RankSixFromThirteen": {
+      "path": "rank_six_thirteen/lean/RankSixFromThirteen.lean",
+      "sha256": "06b529f6df96d4bd03c217a96297f802d04d3ab373474dfbd0da8836f3dfccfa"
+    },
+    "WordTriple": {
+      "path": "rank_six_thirteen/lean/WordTriple.lean",
+      "sha256": "ef7e7358048121b027b96dc1bc1b1fa69555fb3586da22d8e19cb9a08602f4e8"
+    },
+    "Hajnal": {
+      "path": "rank_six_thirteen/lean/Hajnal.lean",
+      "sha256": "6d12b9d2aa44d965a6dcafce0c0c15bbc8edb5ce23c05a6acba04f6ac6c76e16"
+    },
+    "ScalarStep": {
+      "path": "rank_six_thirteen/lean/ScalarStep.lean",
+      "sha256": "67d4d13ee7b47a1bf2ac54fdf4163efdc4c9f0ee7c506962de848679f170bd88"
+    },
+    "Majority": {
+      "path": "rank_six_thirteen/lean/Majority.lean",
+      "sha256": "74a607c3c6ac85be2577a43e8def4efa6e2a43b25831008683023f68682507b5"
+    },
+    "HalfRank": {
+      "path": "rank_six_thirteen/lean/HalfRank.lean",
+      "sha256": "1e25e8191b29661eb384c0e25af9c464cae0bcff974ae75d1c24cee7c77471bc"
+    },
+    "EqualCore": {
+      "path": "rank_six_thirteen/lean/EqualCore.lean",
+      "sha256": "7023effbd700df6fd84fe4b9ed38f1ad1dbf5cf83746cf380307f7286b0ccda0"
+    },
+    "Equator": {
+      "path": "rank_six_thirteen/lean/Equator.lean",
+      "sha256": "14c1c5bff248b8834f119cac3e86ad9743da4c4d733201f64805876c046bec28"
+    },
+    "NextRank": {
+      "path": "rank_six_thirteen/lean/NextRank.lean",
+      "sha256": "ecea2f802e67de6c4512cffbb917dac0dc63c7528e0713e08488936ae59cc569"
+    },
+    "MatchCore": {
+      "path": "rank_six_thirteen/lean/MatchCore.lean",
+      "sha256": "f6247dc5110b7a09519f2dea8028d8e5233fa28807ae993e712e2e4a40fccade"
+    },
+    "WindowClosure": {
+      "path": "rank_six_thirteen/lean/WindowClosure.lean",
+      "sha256": "6ba44daf163ef3c6a1cec8fc3d165a00464152426be6a91ddef8c884a4380898"
+    },
+    "RankReuse": {
+      "path": "rank_six_reuse/RankReuse.lean",
+      "sha256": "aaa0077c8c330c0765b2f33a3959c967f38652170e6a9bb0c34854bf8ce92f5d"
+    },
+    "SevenFrontier": {
+      "path": "rank_seven_frontier/SevenFrontier.lean",
+      "sha256": "2f52534d30701f2a86c3f568636424848099bd6aabead85bc8f35821376db66a"
+    },
+    "RankFilter": {
+      "path": "rank_six_reuse/reductions/CernyConjecture.cerny_conjecture.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "8d16c62a47964f92de84af26e937d1c5ba5bdc5bb955ffa24c6d234525843442"
+    }
+  },
+  "modules": [
+    "OrbitWindow",
+    "Thirds",
+    "FirstGate",
+    "LabelRoute",
+    "GenericHoles",
+    "GenericWeighted",
+    "TwoTurns",
+    "SplitLabels",
+    "EightLate",
+    "NineTenLate",
+    "StartThree",
+    "LongRoute",
+    "CrossTail",
+    "CrossSeed",
+    "TwoTail",
+    "PrimeGate",
+    "PrimeOdd",
+    "PrimeTail",
+    "SevenLate",
+    "SevenSplice",
+    "SevenRange",
+    "SplitTurns",
+    "SplitReset",
+    "Middle",
+    "RankSevenFromTwentyOne",
+    "RankSplice",
+    "FirstPrices",
+    "SevenEight",
+    "NineTen",
+    "NewFrontier",
+    "Milestones"
+  ]
+}
