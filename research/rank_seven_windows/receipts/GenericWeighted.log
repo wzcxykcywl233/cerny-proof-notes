@@ -1,0 +1,3 @@
+'LongReturns.GenericHoles.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.GenericHoles.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.GenericHoles.universal' depends on axioms: [propext, Classical.choice, Quot.sound]

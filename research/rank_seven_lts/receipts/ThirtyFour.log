@@ -1,0 +1,2 @@
+'LongReturns.NearWindow.eightMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.NearWindow.necessary34' depends on axioms: [propext, Classical.choice, Quot.sound]

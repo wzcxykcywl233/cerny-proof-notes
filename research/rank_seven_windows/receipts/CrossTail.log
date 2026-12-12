@@ -1,0 +1,3 @@
+'LongReturns.OrbitWindow.shortTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.primeAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.crossTail' depends on axioms: [propext, Classical.choice, Quot.sound]

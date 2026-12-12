@@ -1,0 +1,3 @@
+'LongReturns.NewFrontier.twoWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.NewFrontier.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.NewFrontier.parent' depends on axioms: [propext, Classical.choice, Quot.sound]

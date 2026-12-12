@@ -1,0 +1,2 @@
+'LongReturns.PrimeGate.pairOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.PrimeGate.pair' depends on axioms: [propext, Classical.choice, Quot.sound]

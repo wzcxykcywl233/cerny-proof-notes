@@ -1,0 +1,3 @@
+'LongReturns.OrbitWindow.primeEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.reversedEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.crossSeed' depends on axioms: [propext, Classical.choice, Quot.sound]

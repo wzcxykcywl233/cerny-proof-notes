@@ -1,0 +1,3 @@
+'LongReturns.OrbitWindow.eightEarly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.nineEarly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.tenEarly' depends on axioms: [propext, Classical.choice, Quot.sound]

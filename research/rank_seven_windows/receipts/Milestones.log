@@ -1,0 +1,6 @@
+'LongReturns.OrbitWindow.milestones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSevenFromTwentyOne.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.eightSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.nineSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.tenSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.NewFrontier.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]

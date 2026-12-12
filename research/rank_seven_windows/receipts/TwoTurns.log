@@ -1,0 +1,2 @@
+'LongReturns.OrbitWindow.turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

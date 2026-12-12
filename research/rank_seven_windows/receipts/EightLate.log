@@ -1,0 +1,7 @@
+'LongReturns.OrbitWindow.eightCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc53orbit/EightLate.lean:59:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'LongReturns.OrbitWindow.jointMenu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.eightLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.eightLate' depends on axioms: [propext, Classical.choice, Quot.sound]

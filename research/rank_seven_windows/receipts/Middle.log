@@ -1,0 +1,6 @@
+'LongReturns.SplitWindow.pairSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.threeCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.quoteEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.middle' depends on axioms: [propext, Classical.choice, Quot.sound]

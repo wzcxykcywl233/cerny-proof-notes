@@ -1,0 +1,4 @@
+'LongReturns.NearWindow.nineAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.NearWindow.nineSquareFrom52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.NearWindow.tenAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.NearWindow.tenSquareFrom77' depends on axioms: [propext, Classical.choice, Quot.sound]

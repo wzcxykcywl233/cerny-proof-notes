@@ -1,0 +1,2 @@
+'RankSevenFromTwentyOne.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSevenFromTwentyOne.square' depends on axioms: [propext, Classical.choice, Quot.sound]

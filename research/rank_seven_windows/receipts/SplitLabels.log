@@ -1,0 +1,9 @@
+'LongReturns.SplitWindow.inherit' depends on axioms: [propext, Classical.choice, Quot.sound]
+/private/tmp/cc53holes/SplitLabels.lean:182:0: warning: automatically included section variable(s) unused in theorem `LongReturns.SplitWindow.trapped`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LongReturns.SplitWindow.trapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.coverFive' depends on axioms: [propext, Classical.choice, Quot.sound]

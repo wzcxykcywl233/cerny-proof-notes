@@ -1,0 +1,3 @@
+'LongReturns.OrbitWindow.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.noChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.growth' depends on axioms: [propext, Classical.choice, Quot.sound]

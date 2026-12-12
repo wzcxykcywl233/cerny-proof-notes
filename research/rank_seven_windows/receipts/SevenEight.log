@@ -1,0 +1,4 @@
+'LongReturns.OrbitWindow.sevenAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.sevenSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.eightAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.eightSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
