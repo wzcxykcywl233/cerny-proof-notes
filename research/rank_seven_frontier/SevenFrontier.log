@@ -1,0 +1,3 @@
+'LongReturns.SevenFrontier.sevenSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SevenFrontier.shortSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SevenFrontier.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
