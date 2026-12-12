@@ -1,0 +1,292 @@
+{
+  "lean": "leanprover/lean4:v4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "oma_sources": {
+    "R_CernyConjecture_cerny_conjecture_R1_H1_R1_H2_R1_H2_R1.lean": "b546c28ebebd6b2c1bda8baf9c7e594dfdec7c6befc9c92409e5d977394107fe",
+    "R_CernyConjecture_cerny_conjecture_R1_H1_R1_H2_R1.lean": "e81d477c00acac1be22af5e3d67792d50ae497e678f90b168445bf43aeec45c2",
+    "R_CernyConjecture_cerny_conjecture_R1_H1_R1.lean": "d9b566f0eef8b61c7f84842b6ff2b46ba47db25d7f517b7c6b726929fbd4b444",
+    "R_CernyConjecture_cerny_conjecture_R1.lean": "0371d118bbb31ef7171d5ae39885ad22e12e2212dd5d2650be1c17ce6a72fa80"
+  },
+  "prerequisites": {
+    "FinalAll": {
+      "path": "rank_six_windows/lean/FinalAll.lean",
+      "sha256": "8e9ea453092545e7be4f37f22f1551119fd85ac349f1dc9b04c7df4710e5e183"
+    },
+    "RankSixFromFourteen": {
+      "path": "rank_six_windows/lean/RankSixFromFourteen.lean",
+      "sha256": "c4b986b363c694675119c65857f6630624301348ca3462e0fd609b3cc39be231"
+    },
+    "DistanceLayers": {
+      "path": "rank_six_windows/lean/DistanceLayers.lean",
+      "sha256": "e972d4d03779f7c0bf501be2163e7d59fee1c8afbe40d8c8d8c8da7af477d9f5"
+    },
+    "ThirteenFrontier": {
+      "path": "rank_six_windows/lean/ThirteenFrontier.lean",
+      "sha256": "ec8fbfae8958ce518a121bbfb6a2a29dd9070299cdc8738091e91551363537ce"
+    },
+    "EarlyGraph": {
+      "path": "rank_six_thirteen/lean/EarlyGraph.lean",
+      "sha256": "debf5dfb48631ddaa80f2a8ad4b3be340ae5af6e163398418b38c67ea946e579"
+    },
+    "EarlyCycle": {
+      "path": "rank_six_thirteen/lean/EarlyCycle.lean",
+      "sha256": "c96a9908e142bbd23533d689a7bea4f924851ae3691b248df136b4e1d478bf80"
+    },
+    "EarlyClose": {
+      "path": "rank_six_thirteen/lean/EarlyClose.lean",
+      "sha256": "5c678c8a5dd3fc2359054fe863c5c4cf836863e44ff4b6087f98199b011e4ce7"
+    },
+    "DepthFour": {
+      "path": "rank_six_thirteen/lean/DepthFour.lean",
+      "sha256": "fced208d9c7998d25297c910b1f74b9afb7af04b80e04415e14c7ce9d858ec91"
+    },
+    "Crossed": {
+      "path": "rank_six_thirteen/lean/Crossed.lean",
+      "sha256": "7410580632e5e29e13133c6ea7e21b354d38c06fd5fb56c76c159517e509c662"
+    },
+    "FourSteps": {
+      "path": "rank_six_thirteen/lean/FourSteps.lean",
+      "sha256": "d58890ba9bb1690a7db55c5652023fbbe05680cdfc6619d9a50c8956c1652be1"
+    },
+    "FullThree": {
+      "path": "rank_six_thirteen/lean/FullThree.lean",
+      "sha256": "3344aad34cafecfe5149c2c7ba1638c5d121e05fd26b882eb1361796d6f6388f"
+    },
+    "WeightedFour": {
+      "path": "rank_six_thirteen/lean/WeightedFour.lean",
+      "sha256": "1f06c9fc7636aac11551d45c5dbdc5d9e12ec3bccedf428d6f8dce2f88005f8d"
+    },
+    "TargetRoute": {
+      "path": "rank_six_thirteen/lean/TargetRoute.lean",
+      "sha256": "50850fe9624ce0d5468d996fe32a409c5087b53ef55523cf9e4209cce9562a95"
+    },
+    "TightPair": {
+      "path": "rank_six_thirteen/lean/TightPair.lean",
+      "sha256": "2848f8600f2250b889be4181f97bce1b6fdb096deaea3507aad3a2d68fc9b9c3"
+    },
+    "ThirteenStrong": {
+      "path": "rank_six_thirteen/lean/ThirteenStrong.lean",
+      "sha256": "1a10625c02d3389616a56d3c3307b1a708ac8990f9788bd98769dc9787e9f8c5"
+    },
+    "TerminalThirteen": {
+      "path": "rank_six_thirteen/lean/TerminalThirteen.lean",
+      "sha256": "b98050362745a00f383c48c17a962721b747ac5e4a4d6c4ec3249e19e64ce491"
+    },
+    "RankSixFromThirteen": {
+      "path": "rank_six_thirteen/lean/RankSixFromThirteen.lean",
+      "sha256": "06b529f6df96d4bd03c217a96297f802d04d3ab373474dfbd0da8836f3dfccfa"
+    },
+    "WordTriple": {
+      "path": "rank_six_thirteen/lean/WordTriple.lean",
+      "sha256": "ef7e7358048121b027b96dc1bc1b1fa69555fb3586da22d8e19cb9a08602f4e8"
+    },
+    "Hajnal": {
+      "path": "rank_six_thirteen/lean/Hajnal.lean",
+      "sha256": "6d12b9d2aa44d965a6dcafce0c0c15bbc8edb5ce23c05a6acba04f6ac6c76e16"
+    },
+    "ScalarStep": {
+      "path": "rank_six_thirteen/lean/ScalarStep.lean",
+      "sha256": "67d4d13ee7b47a1bf2ac54fdf4163efdc4c9f0ee7c506962de848679f170bd88"
+    },
+    "Majority": {
+      "path": "rank_six_thirteen/lean/Majority.lean",
+      "sha256": "74a607c3c6ac85be2577a43e8def4efa6e2a43b25831008683023f68682507b5"
+    },
+    "HalfRank": {
+      "path": "rank_six_thirteen/lean/HalfRank.lean",
+      "sha256": "1e25e8191b29661eb384c0e25af9c464cae0bcff974ae75d1c24cee7c77471bc"
+    },
+    "EqualCore": {
+      "path": "rank_six_thirteen/lean/EqualCore.lean",
+      "sha256": "7023effbd700df6fd84fe4b9ed38f1ad1dbf5cf83746cf380307f7286b0ccda0"
+    },
+    "Equator": {
+      "path": "rank_six_thirteen/lean/Equator.lean",
+      "sha256": "14c1c5bff248b8834f119cac3e86ad9743da4c4d733201f64805876c046bec28"
+    },
+    "NextRank": {
+      "path": "rank_six_thirteen/lean/NextRank.lean",
+      "sha256": "ecea2f802e67de6c4512cffbb917dac0dc63c7528e0713e08488936ae59cc569"
+    },
+    "MatchCore": {
+      "path": "rank_six_thirteen/lean/MatchCore.lean",
+      "sha256": "f6247dc5110b7a09519f2dea8028d8e5233fa28807ae993e712e2e4a40fccade"
+    },
+    "WindowClosure": {
+      "path": "rank_six_thirteen/lean/WindowClosure.lean",
+      "sha256": "6ba44daf163ef3c6a1cec8fc3d165a00464152426be6a91ddef8c884a4380898"
+    },
+    "RankReuse": {
+      "path": "rank_six_reuse/RankReuse.lean",
+      "sha256": "aaa0077c8c330c0765b2f33a3959c967f38652170e6a9bb0c34854bf8ce92f5d"
+    },
+    "SevenFrontier": {
+      "path": "rank_seven_frontier/SevenFrontier.lean",
+      "sha256": "2f52534d30701f2a86c3f568636424848099bd6aabead85bc8f35821376db66a"
+    },
+    "LatestReduction": {
+      "path": "rank_seven_lts/reductions/CernyConjecture.cerny_conjecture.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "ad03d64fa7668034bc78285cda379c680c0a46400c03955ac3dbd11a6a2b200b"
+    },
+    "OrbitWindow": {
+      "path": "rank_seven_windows/lean/OrbitWindow.lean",
+      "sha256": "3117a45e2029b9d66b3e971c2012159afa9ae4d3b40c168a6a6c0dfa1ec2cf6e"
+    },
+    "Thirds": {
+      "path": "rank_seven_windows/lean/Thirds.lean",
+      "sha256": "3b39e16025a857424a37a72016e4495817e4ec3b4e40091b7f42c1859fbe88b8"
+    },
+    "FirstGate": {
+      "path": "rank_seven_windows/lean/FirstGate.lean",
+      "sha256": "be19f6a885a8e1739486d96803fe5c59057c984c6296883cda8e333717688eca"
+    },
+    "LabelRoute": {
+      "path": "rank_seven_windows/lean/LabelRoute.lean",
+      "sha256": "77e0f37215bee7309bc4d4d877427b81c329c43d79bf087b53e534aff7b133ec"
+    },
+    "GenericHoles": {
+      "path": "rank_seven_windows/lean/GenericHoles.lean",
+      "sha256": "c7c6e18d3284d054fb7d5376b89fb032571708a203ca77572659ddad1b3c93d3"
+    },
+    "GenericWeighted": {
+      "path": "rank_seven_windows/lean/GenericWeighted.lean",
+      "sha256": "4917e157a46afbce66379e999003c95543e3ad1a4ce23ee15ff51c0c685d9fe2"
+    },
+    "TwoTurns": {
+      "path": "rank_seven_windows/lean/TwoTurns.lean",
+      "sha256": "3686b5aa977645356445f551765517241dad11cb3d719ec6e9d01a82f3d551f0"
+    },
+    "SplitLabels": {
+      "path": "rank_seven_windows/lean/SplitLabels.lean",
+      "sha256": "ce50081643d000c71b3fb8b7f42b0f2794ae6a553496ea5550ea0e9fb83208bf"
+    },
+    "EightLate": {
+      "path": "rank_seven_windows/lean/EightLate.lean",
+      "sha256": "e7c9173a08c293f3240289f3bf7659c281a014a0e2b9fa6709738cff0ac74888"
+    },
+    "NineTenLate": {
+      "path": "rank_seven_windows/lean/NineTenLate.lean",
+      "sha256": "b77ed408a614efcc130a79c988da3b65a19f31ce39855f89ebeb1c74f3ae54a3"
+    },
+    "StartThree": {
+      "path": "rank_seven_windows/lean/StartThree.lean",
+      "sha256": "7a97c2778ca0cf66e7752a2e1f528548f879ae362d7a7f673136adcff8ccc444"
+    },
+    "LongRoute": {
+      "path": "rank_seven_windows/lean/LongRoute.lean",
+      "sha256": "28002d8025c6eb79ed133129965febc97adb263c2829510eb6679a90f8a481d7"
+    },
+    "CrossTail": {
+      "path": "rank_seven_windows/lean/CrossTail.lean",
+      "sha256": "44b132f0634e8b2df7ce738bf4f45f91ff6d549f486bb8dec2304e9fb2f29034"
+    },
+    "CrossSeed": {
+      "path": "rank_seven_windows/lean/CrossSeed.lean",
+      "sha256": "dbb44e0ad128a9c14429f08f0af05e6bb94deb9e932e12327f05184c0bbe1051"
+    },
+    "TwoTail": {
+      "path": "rank_seven_windows/lean/TwoTail.lean",
+      "sha256": "9bf14632b8c00c05e7303d0264c66c4c5ea3401a25a26a5aa2abfb45c43e972f"
+    },
+    "PrimeGate": {
+      "path": "rank_seven_windows/lean/PrimeGate.lean",
+      "sha256": "face94f68397094861533e03a30f839134d2978ca17259e9b6e2d2e99bd2564c"
+    },
+    "PrimeOdd": {
+      "path": "rank_seven_windows/lean/PrimeOdd.lean",
+      "sha256": "12e64da37946b99f868b7192745293162386385188f85030a857e4b3d11df3a6"
+    },
+    "PrimeTail": {
+      "path": "rank_seven_windows/lean/PrimeTail.lean",
+      "sha256": "8b1a8fb888ff581209e78e31b1d98eb2a8a618424266657b944da56fe81bcc53"
+    },
+    "SevenLate": {
+      "path": "rank_seven_windows/lean/SevenLate.lean",
+      "sha256": "ec7f343035e7ad7a3dd53135f276278b53271738440bf3fad11e902dbc0b41e6"
+    },
+    "SevenSplice": {
+      "path": "rank_seven_windows/lean/SevenSplice.lean",
+      "sha256": "d2382c820f7e6ef1571e1842ceff227ac5fc1957eede6b271c42414378f5b756"
+    },
+    "SevenRange": {
+      "path": "rank_seven_windows/lean/SevenRange.lean",
+      "sha256": "dabe50229e9c4baee5d8ef2bdad7a69aa94250d6c4ef327cbac09298ffc137b0"
+    },
+    "SplitTurns": {
+      "path": "rank_seven_windows/lean/SplitTurns.lean",
+      "sha256": "5385816d1fce9a7e7520a7cf222dbc26ea8830c8a1437c0e3799e964af59fe16"
+    },
+    "SplitReset": {
+      "path": "rank_seven_windows/lean/SplitReset.lean",
+      "sha256": "4e515f1499492f1920e7afb15cd5bc50f0c2be01a644078bafdb7fda0f97ac84"
+    },
+    "Middle": {
+      "path": "rank_seven_windows/lean/Middle.lean",
+      "sha256": "c83c086739bc361e01d03753b48a7640157d99d139d30e3cf0320e7ec340a24a"
+    },
+    "RankSevenFromTwentyOne": {
+      "path": "rank_seven_windows/lean/RankSevenFromTwentyOne.lean",
+      "sha256": "459a4b9114277a632603ed45f53cad49f3b2d808ad5b10df530835a10402289c"
+    },
+    "RankSplice": {
+      "path": "rank_seven_windows/lean/RankSplice.lean",
+      "sha256": "860163bfe1d016d1cf233d4ce5420a73c47d57b72ea36a671795035e205c3a7b"
+    },
+    "FirstPrices": {
+      "path": "rank_seven_windows/lean/FirstPrices.lean",
+      "sha256": "cd22f0839a64cdd37a875712caa4d93b2774318cbe7c008575a74a1b19b9d636"
+    },
+    "SevenEight": {
+      "path": "rank_seven_windows/lean/SevenEight.lean",
+      "sha256": "ef8189b900202993fb84d82d32d2e5ecf27e1b011b4969fd10fa80e3f3533407"
+    },
+    "NineTen": {
+      "path": "rank_seven_windows/lean/NineTen.lean",
+      "sha256": "714408d75e0e1dc79c7caab25f61a048fdf7445467a9adeff7384ed9bf6f2e2c"
+    },
+    "NearWindow": {
+      "path": "rank_seven_lts/NearWindow.lean",
+      "sha256": "d2515355948c797c811fe373e21d727424a183bf9992fedf7f590c24761debda"
+    },
+    "ThirtyFour": {
+      "path": "rank_seven_lts/ThirtyFour.lean",
+      "sha256": "8aab29ef9656288c301777fb8117fb136f6dab3b7102b5d678f46cfb770ca7a5"
+    }
+  },
+  "modules": [
+    "OddWalk",
+    "OddCycle",
+    "ElevenMiddle",
+    "OddPrices",
+    "OddSum",
+    "WordTests",
+    "SmallEscape",
+    "CoreLift",
+    "RiseFull",
+    "NoCommon",
+    "OrbitCases",
+    "JointRoute",
+    "Threshold",
+    "PayTail",
+    "EightLedger",
+    "Middle31",
+    "EightFrom31",
+    "Close34",
+    "SevenSmall",
+    "SevenMid20",
+    "SevenFrom20",
+    "OddLate",
+    "ExtraStops",
+    "OddEdges",
+    "Nearby",
+    "NineFrom47",
+    "Middle68",
+    "Middle69",
+    "TenFrom68",
+    "ElevenPrime",
+    "SplitEleven",
+    "MiddleEleven",
+    "ElevenFrom96",
+    "Frontier54"
+  ]
+}
