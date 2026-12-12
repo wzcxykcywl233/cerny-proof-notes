@@ -1,0 +1,3 @@
+'LongReturns.FourMoves.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.FourMoves.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.FourMoves.universal' depends on axioms: [propext, Classical.choice, Quot.sound]

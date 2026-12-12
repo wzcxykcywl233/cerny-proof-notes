@@ -1,0 +1,2 @@
+'LongReturns.CoreThirteen.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixThirteen.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LongReturns.LowWord.upperPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.LowWord.upperDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.LowWord.halfRank' depends on axioms: [propext, Classical.choice, Quot.sound]

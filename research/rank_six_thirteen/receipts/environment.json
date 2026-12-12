@@ -1,0 +1,58 @@
+{
+  "lean": "leanprover/lean4:v4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "checker_commit": "631bd55d1f57e60d4ca1204b0dd290c459464e42",
+  "checker_sha256": {
+    "tools/check.sh": "8ef391e77a1382cbb5089ff726b5632add236bfc97e76b48f471bd4329cffa98",
+    "tools/lint.py": "23f6af062229b671f9b07324a51f086479a469b452c33e54f63edcd7c4509911",
+    "tools/oma_guard.lean": "026b6e1bdd86b2653ee7ab580fd74037478e3eadae20ccc4942900ce3b9e2d8f",
+    "tools/oma_stage.lean": "ccf2bd27bc87570ee91426abbac757757239c7a3087beacadca12d784c4610f4",
+    "data/catalog.json": "c7302b2a3c6110f884b380a4d9b26743a9e88dd47e6b8e3829fd575f4083e015"
+  },
+  "ancestors_sha256": {
+    "reductions/CernyConjecture.cerny_conjecture.R1.H1.R1.H2.R1.H2.R1.lean": "b546c28ebebd6b2c1bda8baf9c7e594dfdec7c6befc9c92409e5d977394107fe",
+    "reductions/CernyConjecture.cerny_conjecture.R1.H1.R1.H2.R1.lean": "e81d477c00acac1be22af5e3d67792d50ae497e678f90b168445bf43aeec45c2",
+    "reductions/CernyConjecture.cerny_conjecture.R1.H1.R1.lean": "d9b566f0eef8b61c7f84842b6ff2b46ba47db25d7f517b7c6b726929fbd4b444",
+    "reductions/CernyConjecture.cerny_conjecture.R1.lean": "0371d118bbb31ef7171d5ae39885ad22e12e2212dd5d2650be1c17ce6a72fa80"
+  },
+  "modules": [
+    "EarlyGraph",
+    "EarlyCycle",
+    "EarlyClose",
+    "DepthFour",
+    "Crossed",
+    "FourSteps",
+    "FullThree",
+    "WeightedFour",
+    "TargetRoute",
+    "TightPair",
+    "ThirteenStrong",
+    "TerminalThirteen",
+    "RankSixFromThirteen",
+    "WordTriple",
+    "Hajnal",
+    "ScalarStep",
+    "Majority",
+    "HalfRank",
+    "EqualCore",
+    "Equator",
+    "NextRank",
+    "MatchCore",
+    "WindowClosure"
+  ],
+  "prerequisites": [
+    "FinalAll",
+    "RankSixFromFourteen",
+    "DistanceLayers",
+    "ThirteenFrontier"
+  ],
+  "dependency_sha256": {
+    "lean/FinalAll.lean": "8e9ea453092545e7be4f37f22f1551119fd85ac349f1dc9b04c7df4710e5e183",
+    "lean/RankSixFromFourteen.lean": "c4b986b363c694675119c65857f6630624301348ca3462e0fd609b3cc39be231",
+    "lean/DistanceLayers.lean": "e972d4d03779f7c0bf501be2163e7d59fee1c8afbe40d8c8d8c8da7af477d9f5",
+    "lean/ThirteenFrontier.lean": "ec8fbfae8958ce518a121bbfb6a2a29dd9070299cdc8738091e91551363537ce",
+    "reductions/CernyConjecture.cerny_conjecture.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean": "33f71decc15bc006aafffa27306b6114a19cfe7cde6ebc56d514d418032db15c",
+    "proofs/CernyConjecture.cerny_conjecture.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean": "4da474d8c5c44004b3206449fb2777385fb29b1c1ad9fd32b84dc8b06c2e43bd",
+    "proofs/CernyConjecture.cerny_conjecture.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4.lean": "2fef4ab3d9fa9bb1142451c7828faeaf39d377690161468d8beba8b0599346d7"
+  }
+}

@@ -1,0 +1,2 @@
+'LongReturns.CommonCore.localMatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.LowWord.matched' depends on axioms: [propext, Classical.choice, Quot.sound]

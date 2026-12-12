@@ -1,0 +1,17 @@
+/private/tmp/cc52early/EarlyGraph.lean:31:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/private/tmp/cc52early/EarlyGraph.lean:37:10: warning: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp at hzero
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LongReturns.EarlyThirteen.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.EarlyThirteen.project' depends on axioms: [propext, Classical.choice, Quot.sound]

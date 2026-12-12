@@ -1,0 +1,2 @@
+'LongReturns.EarlyThirteen.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.EarlyThirteen.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

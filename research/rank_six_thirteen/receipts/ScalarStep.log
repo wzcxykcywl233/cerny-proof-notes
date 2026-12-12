@@ -1,0 +1,2 @@
+'LongReturns.CommonCore.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.CommonCore.stepMany' depends on axioms: [propext, Classical.choice, Quot.sound]

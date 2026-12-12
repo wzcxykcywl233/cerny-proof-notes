@@ -1,0 +1,4 @@
+'LongReturns.LowWord.priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.LowWord.belowHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.LowWord.sibling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.LowWord.residual' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LongReturns.CommonCore.hajnal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.CommonCore.sharedSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.CommonCore.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
