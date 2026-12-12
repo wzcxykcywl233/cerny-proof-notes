@@ -1,0 +1,3 @@
+'LongReturns.LateFrontier.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.LateFrontier.plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.LateFrontier.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+/private/tmp/cc51main/ThirteenFrontier.lean:142:0: warning: automatically included section variable(s) unused in theorem `LongReturns.ThirteenOdd.simultaneous`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LongReturns.ThirteenOdd.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.ThirteenOdd.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'WordCost.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordCost.sevenLetter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordCost.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordCost.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordCost.linearSix' depends on axioms: [propext, Classical.choice, Quot.sound]

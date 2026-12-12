@@ -1,0 +1,77 @@
+/private/tmp/cc51main/RankSixFromFourteen.lean:351:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:351:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:351:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:351:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:351:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:351:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:808:5: warning: Variable name `h20` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h20
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:815:5: warning: Variable name `h27` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h27
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:822:5: warning: Variable name `h34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:823:5: warning: Variable name `h35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:825:5: warning: Variable name `h37` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h37
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:830:5: warning: Variable name `h42` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h42
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:837:5: warning: Variable name `h49` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h49
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:838:5: warning: Variable name `h50` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h50
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:839:5: warning: Variable name `h51` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h51
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/RankSixFromFourteen.lean:1616:71: warning: Unused tactic linter: `change F.card ≤ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RankSixFromFourteen.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixFromFourteen.residual' depends on axioms: [propext, Classical.choice, Quot.sound]

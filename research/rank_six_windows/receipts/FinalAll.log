@@ -1,0 +1,400 @@
+/private/tmp/cc51main/FinalAll.lean:432:5: warning: Variable name `c21` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c21
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:433:5: warning: Variable name `c22` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c22
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:435:5: warning: Variable name `c24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:438:5: warning: Variable name `c27` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c27
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:440:5: warning: Variable name `c29` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c29
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:442:5: warning: Variable name `c31` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c31
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:448:5: warning: Variable name `c37` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c37
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:450:5: warning: Variable name `c39` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c39
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:454:5: warning: Variable name `c43` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c43
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:457:5: warning: Variable name `c46` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c46
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:459:5: warning: Variable name `c48` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c48
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:461:5: warning: Variable name `c50` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c50
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:467:5: warning: Variable name `c56` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c56
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:469:5: warning: Variable name `c58` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c58
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:473:5: warning: Variable name `c62` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c62
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:482:5: warning: Variable name `c71` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c71
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:484:5: warning: Variable name `c73` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c73
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:485:5: warning: Variable name `c74` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c74
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:490:5: warning: Variable name `c79` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c79
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:491:5: warning: Variable name `c80` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c80
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:493:5: warning: Variable name `c82` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c82
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:494:5: warning: Variable name `c83` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c83
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:495:5: warning: Variable name `c84` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c84
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:497:5: warning: Variable name `c86` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c86
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:501:5: warning: Variable name `c90` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c90
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:508:5: warning: Variable name `c97` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c97
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:509:5: warning: Variable name `c98` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c98
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:511:5: warning: Variable name `c100` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c100
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:512:5: warning: Variable name `c101` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c101
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:513:5: warning: Variable name `c102` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c102
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:517:5: warning: Variable name `c106` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c106
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:518:5: warning: Variable name `c107` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c107
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:520:5: warning: Variable name `c109` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c109
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:521:5: warning: Variable name `c110` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c110
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:1806:34: warning: Variable name `cl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _cl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:2000:67: warning: Variable name `entry` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _entry
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:2066:13: warning: This simp argument is unused:
+  card_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fintype.card_fin] at h3 h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/private/tmp/cc51main/FinalAll.lean:2287:13: warning: This simp argument is unused:
+  card_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fintype.card_fin, n] at h3 h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/private/tmp/cc51main/FinalAll.lean:2384:39: warning: Variable name `physical` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physical
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:2384:89: warning: Variable name `inj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _inj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:2415:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/private/tmp/cc51main/FinalAll.lean:2419:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/private/tmp/cc51main/FinalAll.lean:2415:46: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/private/tmp/cc51main/FinalAll.lean:2875:36: warning: Try `simp at zU` instead of `simpa using zU`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:3478:2: warning: Try `simp at bad` instead of `simpa using bad`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:3763:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/private/tmp/cc51main/FinalAll.lean:3763:2: warning: Unused tactic linter: `all_goals omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/private/tmp/cc51main/FinalAll.lean:3803:57: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:4202:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/private/tmp/cc51main/FinalAll.lean:4462:30: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:4524:86: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/private/tmp/cc51main/FinalAll.lean:4602:86: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/private/tmp/cc51main/FinalAll.lean:4794:44: warning: This simp argument is unused:
+  Fintype.card_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/private/tmp/cc51main/FinalAll.lean:4960:0: warning: automatically included section variable(s) unused in theorem `LongReturns.PoolEscape.ofReach`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc51main/FinalAll.lean:5152:0: warning: automatically included section variable(s) unused in theorem `LongReturns.PhysicalCut.castRow`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc51main/FinalAll.lean:6119:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:6119:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:6119:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:6119:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:6119:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:6119:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:6144:0: warning: automatically included section variable(s) unused in theorem `LongReturns.ChromaticFourTail.step`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc51main/FinalAll.lean:6321:43: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tally, Finsupp.finsetSum_apply, atom, miss]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/private/tmp/cc51main/FinalAll.lean:6629:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/private/tmp/cc51main/FinalAll.lean:6679:38: warning: Variable name `rank` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _rank
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/private/tmp/cc51main/FinalAll.lean:7132:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7132:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7132:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7132:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7132:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7132:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7157:0: warning: automatically included section variable(s) unused in theorem `FiveWindow.ChromaticFourTail.step`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:7530:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/private/tmp/cc51main/FinalAll.lean:8177:71: warning: Unused tactic linter: `change F.card ≤ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RankSixFromFifteen.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixFromFifteen.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
