@@ -1,0 +1,4 @@
+'LongReturns.OddCycle.paintLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.finalPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.savings' depends on axioms: [propext, Classical.choice, Quot.sound]

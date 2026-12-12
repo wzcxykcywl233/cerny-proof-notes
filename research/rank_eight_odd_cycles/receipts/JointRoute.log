@@ -1,0 +1,3 @@
+'LongReturns.Window54.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window54.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window54.routeFromTable' depends on axioms: [propext, Classical.choice, Quot.sound]

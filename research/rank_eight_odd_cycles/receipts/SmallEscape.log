@@ -1,0 +1,2 @@
+'LongReturns.SplitWindow.avoidBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.avoidCore' depends on axioms: [propext, Classical.choice, Quot.sound]

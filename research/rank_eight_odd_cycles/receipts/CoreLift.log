@@ -1,0 +1,3 @@
+'LongReturns.SplitWindow.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.coreLift' depends on axioms: [propext, Classical.choice, Quot.sound]

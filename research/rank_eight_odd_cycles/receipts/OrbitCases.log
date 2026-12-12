@@ -1,0 +1,2 @@
+'LongReturns.Window54.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window54.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]

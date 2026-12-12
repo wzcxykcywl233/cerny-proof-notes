@@ -1,0 +1,4 @@
+'LongReturns.OrbitWindow.oddStops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.sevenNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.nineOddLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.tenOddLinear' depends on axioms: [propext, Classical.choice, Quot.sound]

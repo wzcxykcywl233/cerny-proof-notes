@@ -1,0 +1,2 @@
+'LongReturns.Window54.nineCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window54.at34' depends on axioms: [propext, Classical.choice, Quot.sound]

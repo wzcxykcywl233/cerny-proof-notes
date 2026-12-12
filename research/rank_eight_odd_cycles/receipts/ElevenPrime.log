@@ -1,0 +1,2 @@
+'LongReturns.OrbitWindow.primeFinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitWindow.elevenPrimeLinear' depends on axioms: [propext, Classical.choice, Quot.sound]

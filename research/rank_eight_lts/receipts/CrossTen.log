@@ -1,0 +1,3 @@
+'LongReturns.CrossTen.priceSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.CrossTen.crossFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.CrossTen.riseEight' depends on axioms: [propext, Classical.choice, Quot.sound]

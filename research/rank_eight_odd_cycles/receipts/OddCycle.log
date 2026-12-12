@@ -1,0 +1,8 @@
+'LongReturns.OddCycle.upgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.globalStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.turnStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.eightLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OddCycle.eightTurns' depends on axioms: [propext, Classical.choice, Quot.sound]

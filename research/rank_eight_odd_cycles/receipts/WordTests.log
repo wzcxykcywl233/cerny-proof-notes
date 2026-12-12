@@ -1,0 +1,2 @@
+'LongReturns.Window54.payOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window54.payTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
