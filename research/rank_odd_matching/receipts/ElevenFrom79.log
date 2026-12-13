@@ -1,0 +1,3 @@
+'LongReturns.Seven56.depths79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Seven56.strong79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Seven56.elevenFrom79' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LongReturns.Seven56.fewOrbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Boundary78.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Boundary78.fromThin' depends on axioms: [propext, Classical.choice, Quot.sound]

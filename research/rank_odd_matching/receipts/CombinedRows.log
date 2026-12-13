@@ -1,0 +1,4 @@
+'LongReturns.Row56.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.growing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.doubleGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]

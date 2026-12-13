@@ -1,0 +1,2 @@
+'LongReturns.Seven56.strong83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Seven56.elevenFrom83' depends on axioms: [propext, Classical.choice, Quot.sound]

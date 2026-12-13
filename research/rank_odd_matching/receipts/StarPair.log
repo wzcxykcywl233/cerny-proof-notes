@@ -1,0 +1,1 @@
+'LongReturns.Window55.starPair' depends on axioms: [propext, Classical.choice, Quot.sound]

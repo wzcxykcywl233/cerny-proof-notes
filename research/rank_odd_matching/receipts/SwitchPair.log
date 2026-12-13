@@ -1,0 +1,3 @@
+'LongReturns.Row56.fullExcept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.switchPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.switchPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

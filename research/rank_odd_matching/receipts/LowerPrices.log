@@ -1,0 +1,8 @@
+'LongReturns.Prices56.sevenTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Prices56.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Prices56.eightTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Prices56.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Prices56.nineTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Prices56.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Prices56.tenTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Prices56.ten' depends on axioms: [propext, Classical.choice, Quot.sound]

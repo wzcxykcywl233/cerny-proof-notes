@@ -1,0 +1,2 @@
+'LongReturns.Seven56.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Seven56.twoWords' depends on axioms: [propext, Classical.choice, Quot.sound]

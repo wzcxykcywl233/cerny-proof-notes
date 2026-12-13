@@ -1,0 +1,3 @@
+'LongReturns.Prices56.threeCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Prices56.threeWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Prices56.withTen56' depends on axioms: [propext, Classical.choice, Quot.sound]

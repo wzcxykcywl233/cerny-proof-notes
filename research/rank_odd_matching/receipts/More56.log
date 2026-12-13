@@ -1,0 +1,5 @@
+'LongReturns.Frontier56.extraOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Frontier56.extraTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Frontier56.twelveFrom143' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Frontier56.thirteenFrom207' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Frontier56.fourteenFrom281' depends on axioms: [propext, Classical.choice, Quot.sound]
