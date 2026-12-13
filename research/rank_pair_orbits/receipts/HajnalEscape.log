@@ -1,0 +1,2 @@
+'LongReturns.Window57.hajnalStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.hajnalEscape' depends on axioms: [propext, Classical.choice, Quot.sound]

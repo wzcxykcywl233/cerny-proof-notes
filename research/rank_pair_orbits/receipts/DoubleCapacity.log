@@ -1,0 +1,4 @@
+'LongReturns.SplitWindow.doubleCutCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.reflectHoles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.freeLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.pairOrDoubleExit' depends on axioms: [propext, Classical.choice, Quot.sound]

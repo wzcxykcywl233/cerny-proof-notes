@@ -1,0 +1,3 @@
+'LongReturns.Window57.fixedPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.elevenFrom78' depends on axioms: [propext, Classical.choice, Quot.sound]

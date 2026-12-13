@@ -1,0 +1,3 @@
+'LongReturns.Row56.orientedCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.outsideCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.switchOrCell' depends on axioms: [propext, Classical.choice, Quot.sound]

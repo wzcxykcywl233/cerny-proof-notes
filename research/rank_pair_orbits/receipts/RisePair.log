@@ -1,0 +1,2 @@
+'LongReturns.Row56.risePairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.risePair' depends on axioms: [propext, Classical.choice, Quot.sound]

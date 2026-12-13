@@ -1,0 +1,6 @@
+'LongReturns.SquareBarrier.sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SquareBarrier.refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SquareBarrier.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SquareBarrier.shiftMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SquareBarrier.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SquareBarrier.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

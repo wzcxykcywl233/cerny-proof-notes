@@ -1,0 +1,3 @@
+'LongReturns.Window57.pairKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.descendPerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.quotientHalf' depends on axioms: [propext, Classical.choice, Quot.sound]

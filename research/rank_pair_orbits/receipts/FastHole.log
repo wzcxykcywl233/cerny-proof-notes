@@ -1,0 +1,3 @@
+'LongReturns.Row56.forwardSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.exposeFast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.keepPair' depends on axioms: [propext, Classical.choice, Quot.sound]

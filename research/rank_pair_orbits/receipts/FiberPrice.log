@@ -1,0 +1,3 @@
+'LongReturns.Window57.fibrePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.projectedPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.permutationPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

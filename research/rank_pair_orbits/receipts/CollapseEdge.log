@@ -1,0 +1,4 @@
+'LongReturns.Window57.pushReturn' depends on axioms: [propext, Quot.sound]
+'LongReturns.Window57.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.collapseEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.allAcross' depends on axioms: [propext, Classical.choice, Quot.sound]

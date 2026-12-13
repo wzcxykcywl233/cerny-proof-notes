@@ -1,0 +1,5 @@
+'LongReturns.Window57.smallNine72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.bottom72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.large72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.table72' depends on axioms: [propext, Quot.sound]
+'LongReturns.Window57.fromTen72' depends on axioms: [propext, Classical.choice, Quot.sound]

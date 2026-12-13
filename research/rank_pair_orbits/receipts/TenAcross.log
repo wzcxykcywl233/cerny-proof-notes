@@ -1,0 +1,1 @@
+'LongReturns.Window57.tenAcross' depends on axioms: [propext, Classical.choice, Quot.sound]

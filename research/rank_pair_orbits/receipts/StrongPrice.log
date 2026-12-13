@@ -1,0 +1,6 @@
+'LongReturns.Window57.strongFibrePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.strongProjectedPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.strongPermutationPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.strongQuotientHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.strongQuotient10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.strongNineToSix' depends on axioms: [propext, Classical.choice, Quot.sound]

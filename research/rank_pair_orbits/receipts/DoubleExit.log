@@ -1,0 +1,3 @@
+'LongReturns.Row56.leaveTogether' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.bothErase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.doubleExit' depends on axioms: [propext, Classical.choice, Quot.sound]

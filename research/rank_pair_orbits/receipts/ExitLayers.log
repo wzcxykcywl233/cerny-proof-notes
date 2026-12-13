@@ -1,0 +1,2 @@
+'LongReturns.Row56.exitLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Row56.exitPool' depends on axioms: [propext, Classical.choice, Quot.sound]

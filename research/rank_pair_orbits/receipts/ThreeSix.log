@@ -1,0 +1,2 @@
+'LongReturns.Window57.threeSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.twoOrbits' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LongReturns.Window57.commonFour' depends on axioms: [propext]
+'LongReturns.Window57.noTriple' depends on axioms: [propext, Quot.sound]
+'LongReturns.Window57.tripleCount' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LongReturns.Window55.pairOrAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.pairOrExit' depends on axioms: [propext, Classical.choice, Quot.sound]

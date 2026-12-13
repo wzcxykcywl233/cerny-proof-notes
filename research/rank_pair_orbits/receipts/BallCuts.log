@@ -1,0 +1,4 @@
+'LongReturns.SplitWindow.growBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.ballSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.growAgain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitWindow.cutCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]

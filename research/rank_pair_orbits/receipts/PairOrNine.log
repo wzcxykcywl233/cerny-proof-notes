@@ -1,0 +1,3 @@
+'LongReturns.Window57.allPres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.allNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window57.pairOrNine' depends on axioms: [propext, Classical.choice, Quot.sound]
