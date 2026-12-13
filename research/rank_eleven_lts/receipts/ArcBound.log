@@ -1,0 +1,1 @@
+'LongReturns.OddProjection.Ring.near' depends on axioms: [propext, Classical.choice, Quot.sound]

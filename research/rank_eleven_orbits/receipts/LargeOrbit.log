@@ -1,0 +1,3 @@
+'LongReturns.Window55.threeTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.largeOrbitAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.largeOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]

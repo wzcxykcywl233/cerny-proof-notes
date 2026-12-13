@@ -1,0 +1,4 @@
+'LongReturns.Palette55.topHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Palette55.boundaryOfCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Palette55.upperPaint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Palette55.route' depends on axioms: [propext, Classical.choice, Quot.sound]

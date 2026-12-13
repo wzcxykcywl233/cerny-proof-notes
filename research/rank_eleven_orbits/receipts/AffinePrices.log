@@ -1,0 +1,8 @@
+'LongReturns.AffinePrices.eightTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.AffinePrices.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.AffinePrices.nineTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.AffinePrices.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.AffinePrices.tenTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.AffinePrices.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.AffinePrices.elevenTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.AffinePrices.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]

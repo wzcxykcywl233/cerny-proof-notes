@@ -1,0 +1,7 @@
+'LongReturns.Projected55.shortOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Projected55.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Projected55.topHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Projected55.elevenTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Projected55.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Projected55.elevenFrom89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Projected55.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]

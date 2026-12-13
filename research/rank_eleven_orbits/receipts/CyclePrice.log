@@ -1,0 +1,3 @@
+'LongReturns.TightOdd.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.resetOdd' depends on axioms: [propext, Classical.choice, Quot.sound]

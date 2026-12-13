@@ -1,0 +1,2 @@
+'LongReturns.OrbitFee.paintFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitFee.expand' depends on axioms: [propext, Classical.choice, Quot.sound]

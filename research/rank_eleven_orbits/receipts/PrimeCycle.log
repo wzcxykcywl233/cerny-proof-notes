@@ -1,0 +1,3 @@
+'LongReturns.PrimeCycle.shape' depends on axioms: [propext, Quot.sound]
+'LongReturns.PrimeCycle.rotation' depends on axioms: [propext, Quot.sound]
+'LongReturns.PrimeCycle.smallOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]

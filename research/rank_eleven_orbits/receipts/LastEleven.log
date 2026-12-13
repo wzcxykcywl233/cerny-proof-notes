@@ -1,0 +1,2 @@
+'LongReturns.SplitEleven.quoteTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.SplitEleven.at95' depends on axioms: [propext, Classical.choice, Quot.sound]

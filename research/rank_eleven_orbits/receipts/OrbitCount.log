@@ -1,0 +1,4 @@
+'LongReturns.OrbitFee.orbitPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitFee.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitFee.tightPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitFee.orbitCount' depends on axioms: [propext, Classical.choice, Quot.sound]

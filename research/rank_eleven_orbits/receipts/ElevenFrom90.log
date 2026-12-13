@@ -1,0 +1,3 @@
+'LongReturns.Window55.fourBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.strongBelow91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.elevenFrom90' depends on axioms: [propext, Classical.choice, Quot.sound]

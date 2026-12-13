@@ -1,0 +1,2 @@
+'LongReturns.Window55.eightEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.threeNear' depends on axioms: [propext, Classical.choice, Quot.sound]

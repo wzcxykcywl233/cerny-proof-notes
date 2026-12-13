@@ -1,0 +1,3 @@
+'LongReturns.TightOdd.bareWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.escape' depends on axioms: [propext, Classical.choice, Quot.sound]

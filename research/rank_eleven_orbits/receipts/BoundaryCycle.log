@@ -1,0 +1,4 @@
+'LongReturns.Window55.orbitPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.exactDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.pending95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.elevenFrom95' depends on axioms: [propext, Classical.choice, Quot.sound]

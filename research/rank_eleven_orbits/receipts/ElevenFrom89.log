@@ -1,0 +1,2 @@
+'LongReturns.Window55.strongBelow90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.elevenFrom89' depends on axioms: [propext, Classical.choice, Quot.sound]

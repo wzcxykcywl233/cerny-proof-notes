@@ -1,0 +1,2 @@
+'LongReturns.TightOdd.evade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.paletteStep' depends on axioms: [propext, Classical.choice, Quot.sound]

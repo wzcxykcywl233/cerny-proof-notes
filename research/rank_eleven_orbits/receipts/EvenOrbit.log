@@ -1,0 +1,3 @@
+'LongReturns.TightOdd.moveTwice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.evenOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.lastEven' depends on axioms: [propext, Classical.choice, Quot.sound]

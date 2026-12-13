@@ -1,0 +1,3 @@
+'LongReturns.TightOdd.flexiblePaint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.fromPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'LongReturns.Window55.lastPrices' depends on axioms: [propext, Classical.choice, Quot.sound]

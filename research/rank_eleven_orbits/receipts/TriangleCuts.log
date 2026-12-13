@@ -1,0 +1,3 @@
+'LongReturns.Window55.crossCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.directCliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.indirectCliques' depends on axioms: [propext, Classical.choice, Quot.sound]

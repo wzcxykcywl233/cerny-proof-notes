@@ -1,0 +1,1 @@
+'LongReturns.Window55.pivot52' depends on axioms: [propext, Classical.choice, Quot.sound]

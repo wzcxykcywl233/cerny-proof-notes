@@ -1,0 +1,2 @@
+'LongReturns.OrbitFee.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.OrbitFee.sign' depends on axioms: [propext, Classical.choice, Quot.sound]

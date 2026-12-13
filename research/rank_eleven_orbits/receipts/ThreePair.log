@@ -1,0 +1,2 @@
+'LongReturns.Window55.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.triPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

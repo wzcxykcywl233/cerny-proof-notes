@@ -1,0 +1,2 @@
+'LongReturns.TightOdd.noShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.TightOdd.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

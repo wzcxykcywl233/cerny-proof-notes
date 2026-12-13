@@ -1,0 +1,2 @@
+'LongReturns.Palette55.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Palette55.elevenTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

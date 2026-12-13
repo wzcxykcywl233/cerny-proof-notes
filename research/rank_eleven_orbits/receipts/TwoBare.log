@@ -1,0 +1,2 @@
+'LongReturns.Window55.bareGeneral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongReturns.Window55.twoBare' depends on axioms: [propext, Classical.choice, Quot.sound]
